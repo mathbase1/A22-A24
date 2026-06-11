@@ -1,0 +1,731 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>GCSE Maths (Foundation) — Algebra Topic Preview (A22–A24)</title>
+<style>
+:root{
+  --ink:#0f172a;--muted:#6b7280;--accent:#2563eb;--bg:#ffffff;--border:#e5e7eb;
+  --green:#16a34a;--orange:#f59e0b;--red:#dc2626;--panel:#ffffff;--blue-dark:#1d4ed8;
+}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font:19px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Ubuntu,"Helvetica Neue",Arial,"Noto Sans",sans-serif}
+header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--border)}
+main{max-width:1120px;margin:1.2rem auto 4rem;padding:0 1rem}.bar{display:flex;gap:.65rem;align-items:center;flex-wrap:wrap;padding:.75rem .9rem}.bar .group{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}.bar label{font-weight:900;color:#111827;font-size:1rem}.spacer{flex:1}.actions{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap}
+select,input[type="text"],input[type="number"]{padding:.55rem .65rem;border:1px solid var(--border);border-radius:.6rem;min-width:150px;background:#fff;color:var(--ink);font-size:1rem}input[type="text"],input[type="number"]{min-width:180px}.primary{background:var(--accent);color:#fff;border:1px solid var(--accent);border-radius:.65rem;padding:.6rem 1.05rem;cursor:pointer;font-weight:900;font-size:1rem}.ghost{background:#fff;color:var(--ink);border:1px solid var(--border);border-radius:.65rem;padding:.6rem 1.05rem;cursor:pointer;font-weight:900;font-size:1rem}
+.qpanel{border:1px solid var(--border);border-radius:1rem;overflow:hidden;margin-top:1rem;box-shadow:0 1px 0 rgba(0,0,0,.03)}.qhead{padding:1rem 1.05rem;border-bottom:1px solid var(--border);background:linear-gradient(180deg,#fbfdff,#f8fafc);display:flex;align-items:center;justify-content:space-between;gap:.7rem;flex-wrap:wrap}.qhead h3{margin:.1rem 0;font-size:1.2rem}.qbody{padding:1.1rem 1.05rem}.badge{display:inline-block;margin-left:.55rem;padding:.08rem .5rem;border:1px solid var(--border);border-radius:8px;background:#eef2ff;font-size:.95rem}.paper-tag{font-weight:900;text-transform:uppercase;letter-spacing:.02em;font-size:.95rem}.paper-tag.nc{color:#15803d}.paper-tag.calc{color:#1d4ed8}.paper-tag.shared{color:#7c3aed}
+.item{padding:1rem .1rem;border-bottom:1px dashed rgba(229,231,235,.9)}.item:last-child{border-bottom:none}.parttop{display:flex;align-items:center;justify-content:space-between;gap:.8rem;flex-wrap:wrap;margin-bottom:.45rem}.partlabel{font-weight:900;font-size:1.05rem}.endmark{font-weight:900;color:#334155}.itemmain{display:grid;grid-template-columns:minmax(0,1fr) minmax(290px,auto);gap:1rem 1.35rem;align-items:start}.qtext{min-width:280px}.answercol{display:flex;justify-content:flex-end;align-items:flex-start;min-width:290px}.fieldstack{display:grid;gap:.65rem;justify-items:end}.fieldrow{display:flex;gap:.55rem;align-items:center;flex-wrap:wrap;justify-content:flex-end}.inputlabel{display:inline-flex;align-items:center;font-weight:900}.fieldhint{color:var(--muted);font-size:.94rem}.formula,.math-inline math,.mathline math,.feedback math,.partfb math,.inputlabel math,.choicecard math{font-size:1.08em}.mathline{display:block;margin:.35rem 0 .25rem 0}.mathline math{display:block}.textline{display:block;margin:.12rem 0}.mapbox{display:inline-block;border:1px solid var(--border);border-radius:.75rem;background:#f8fafc;padding:.6rem .8rem;margin:.35rem 0}.mapline{display:block;white-space:nowrap}.choices{display:grid;gap:.15rem;margin:.35rem 0}.choice-line{display:block}.feedback{margin-top:1rem;border:1px solid var(--border);border-radius:.75rem;padding:.85rem 1rem;background:#f8fafc}.feedback.good{background:#ecfdf5;border-color:rgba(22,163,74,.22);color:#065f46}.feedback.bad{background:#fef2f2;border-color:rgba(220,38,38,.22);color:#7f1d1d}.feedback.partial{background:#fffbeb;border-color:rgba(245,158,11,.28);color:#92400e}.partfb{margin-top:.65rem;border:1px solid var(--border);border-radius:.75rem;padding:.65rem .8rem;background:#f8fafc;font-size:.96rem;display:none}.partfb.good{background:#ecfdf5;border-color:rgba(22,163,74,.22);color:#065f46;display:block}.partfb.bad{background:#fef2f2;border-color:rgba(220,38,38,.22);color:#7f1d1d;display:block}.partfb.partial{background:#fffbeb;border-color:rgba(245,158,11,.28);color:#92400e;display:block}.ok{outline:2px solid rgba(22,163,74,.35);border-color:rgba(22,163,74,.55)!important}.badinput{outline:2px solid rgba(220,38,38,.28);border-color:rgba(220,38,38,.55)!important}.partial-input{outline:2px solid rgba(245,158,11,.28);border-color:rgba(245,158,11,.55)!important}.smallmuted{color:var(--muted);font-size:.95rem}.answerlist{margin:.5rem 0 0 1.2rem}.answerlist li{margin:.25rem 0}
+.choicegroup{display:grid;gap:.55rem;min-width:260px;margin:.5rem 0}.choicecard{display:flex;gap:.6rem;align-items:flex-start;padding:.55rem .7rem;border:1px solid var(--border);border-radius:.8rem;background:#fff;cursor:pointer}.choicecard input[type="radio"]{margin-top:.25rem;min-width:auto}.choicecard .optletter{font-weight:900;min-width:1.7rem}.choicecard .optlabel{display:block;flex:1}.choicegroup.ok{outline:2px solid rgba(22,163,74,.35);border-radius:.8rem}.choicegroup.badinput{outline:2px solid rgba(220,38,38,.28);border-radius:.8rem}.choicegroup.partial-input{outline:2px solid rgba(245,158,11,.28);border-radius:.8rem}
+.ineqwrap{display:grid;gap:.4rem}.ineqbuttons{display:flex;gap:.35rem;flex-wrap:wrap;justify-content:flex-end}.symbtn{background:#fff;color:var(--ink);border:1px solid var(--border);border-radius:.55rem;padding:.35rem .55rem;cursor:pointer;font-weight:900;font-size:1rem;line-height:1}.symbtn:hover{background:#f8fafc}.widefield{min-width:270px}.fullwidth-inputs .fieldstack{justify-items:start}.fullwidth-inputs .fieldrow{justify-content:flex-start}
+.nl-widget{display:grid;gap:15px;margin-top:.75rem;width:100%}.nl-modes{display:flex;gap:12px;flex-wrap:wrap}.mode-btn{padding:12px 15px;border-radius:12px;font-size:1.05rem}.mode-btn.active{background:var(--blue-dark);border-color:var(--blue-dark);color:#fff}.nl-hint{color:var(--muted);font-size:1.05rem}.nl-svg{width:100%;display:block;background:#fff;border:1px solid var(--border);border-radius:14px}.axis-line{stroke:#334155;stroke-width:4.5}.tick{stroke:#475569;stroke-width:3}.tick-label{fill:#334155;font-size:20px;font-weight:800}.solution-line{stroke:var(--blue-dark);stroke-width:12;stroke-linecap:round}.handle{stroke:var(--blue-dark);stroke-width:4.5}.handle.open{fill:#fff}.handle.closed{fill:var(--blue-dark)}.endpoint-value{fill:var(--blue-dark);font-size:20px;font-weight:900}.nl-footer{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}.nl-readout{font-size:1.05rem;min-height:.2rem}.soft-btn.small{padding:10px 13px;font-size:1rem}
+.point-widget{display:grid;gap:.45rem;border:1px solid var(--border);border-radius:.8rem;background:#fff;padding:.7rem;margin-top:.5rem}.point-axis{display:flex;align-items:flex-end;gap:.35rem;flex-wrap:wrap}.pt-btn{min-width:38px;min-height:38px;border:1px solid #cbd5e1;background:#fff;border-radius:999px;font-weight:900;cursor:pointer}.pt-btn.selected{background:#1d4ed8;color:#fff;border-color:#1d4ed8}.point-hint{color:var(--muted);font-size:.94rem}.numberline-host.ok,.point-widget.ok{outline:2px solid rgba(22,163,74,.35);border-radius:.8rem}.numberline-host.badinput,.point-widget.badinput{outline:2px solid rgba(220,38,38,.28);border-radius:.8rem}.numberline-host.partial-input,.point-widget.partial-input{outline:2px solid rgba(245,158,11,.28);border-radius:.8rem}
+@media (max-width:760px){.itemmain{grid-template-columns:1fr;align-items:start}.answercol{justify-content:flex-start;min-width:0}.fieldstack{justify-items:start}.fieldrow{justify-content:flex-start}.qtext{min-width:220px}.ineqbuttons{justify-content:flex-start}.widefield{min-width:100%}}
+</style>
+</head>
+<body>
+<header><div class="bar">
+  <div class="group"><label for="topicSel">Topic</label><select id="topicSel"></select></div>
+  <div class="group"><label for="marksSel">Marks</label><select id="marksSel"><option value="1">1 mark</option><option value="2">2 marks</option><option value="3">3 marks</option><option value="4">4 marks</option><option value="5">5 marks</option></select></div>
+  <div class="group"><label for="calcSel">Paper</label><select id="calcSel"><option value="noncalc">Non-calculator</option><option value="calc">Calculator</option></select></div>
+  <div class="spacer"></div><div class="actions"><button class="primary" id="regenBtn" type="button">Regenerate numbers</button><button class="ghost" id="checkBtn" type="button">Check</button><button class="ghost" id="revealBtn" type="button">Reveal answers</button></div>
+</div></header>
+<main><section id="preview"></section><div class="feedback" id="fb" style="display:none"></div></main>
+<script>
+
+const TOPICS=[
+  {code:"A22",name:"Inequality Symbols / Simple Solution-Set Language",labelCode:"A22"},
+  {code:"A23",name:"Inequalities on a Number Line",labelCode:"A23"},
+  {code:"A24",name:"Solve Inequalities",labelCode:"A24"},
+  {code:"A24AP",name:"Solve Inequalities — Applications",labelCode:"A24 AP"}
+];
+const MNS="http://www.w3.org/1998/Math/MathML";
+let UID=0;function newId(p="f"){UID+=1;return `${p}_${UID}`;}
+function hashToUint32(str){let h=2166136261>>>0;for(let i=0;i<str.length;i++){h^=str.charCodeAt(i);h=Math.imul(h,16777619);}return h>>>0;}
+function cryptoSeed(){if(window.crypto&&crypto.getRandomValues){const a=new Uint32Array(1);crypto.getRandomValues(a);return a[0]>>>0;}return (Math.random()*2**32)>>>0;}
+function mulberry32(seed){let t=seed>>>0;return function(){t+=0x6D2B79F5;let x=t;x=Math.imul(x^(x>>>15),x|1);x^=x+Math.imul(x^(x>>>7),x|61);return ((x^(x>>>14))>>>0)/4294967296;};}
+function makeRng(seedLike){const seed=(seedLike===undefined||seedLike===null||seedLike==="")?cryptoSeed():(typeof seedLike==="number"?(seedLike>>>0):hashToUint32(String(seedLike)));const r=mulberry32(seed);return{seed,float:()=>r(),int:(min,max)=>Math.floor(r()*(Math.floor(max)-Math.ceil(min)+1))+Math.ceil(min),choice:(arr)=>arr[Math.floor(r()*arr.length)],shuffle:(arr)=>{const a=arr.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}};}
+function fmt(x,maxDp=8){const n=Number(x);if(!Number.isFinite(n))return String(x);return n.toFixed(maxDp).replace(/\.0+$/,'').replace(/(\.\d*?)0+$/,'$1');}
+function escapeHtml(s){return String(s??"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");}
+function textLine(text){return `<div class="textline">${escapeHtml(text)}</div>`;}
+function rawTextLine(html){return `<div class="textline">${html}</div>`;}
+function letters(i){return `(${String.fromCharCode(97+i)})`;}
+function paperTagHtml(paperMode,topic){return paperMode==="calc"?`<span class="paper-tag calc">CALCULATOR</span>`:`<span class="paper-tag nc">NON-CALCULATOR</span>`;}
+function asNum(v){let s=String(v??"").trim().replace(/,/g,"").replace(/−/g,"-");if(!s)return NaN;const x=Number(s);return Number.isFinite(x)?x:NaN;}
+function close(a,b,tol=1e-8){return Math.abs(Number(a)-Number(b))<=tol;}
+function mo(s){const map={"-":"−","*":"","/":"÷","<=":"≤",">=":"≥","!=":"≠","<":"&lt;",">":"&gt;"};return `<mo>${map[s]!==undefined?map[s]:escapeHtml(s)}</mo>`;}
+function mi(s){return `<mi>${escapeHtml(s)}</mi>`;}function mn(n){return `<mn>${escapeHtml(fmt(n))}</mn>`;}function mrow(...p){return `<mrow>${p.join("")}</mrow>`;}function msup(b,e){return `<msup>${b}${e}</msup>`;}function mfrac(n,d){return `<mfrac><mrow>${n}</mrow><mrow>${d}</mrow></mfrac>`;}
+function findTopOp(s,ops){let d=0;for(let i=s.length-1;i>=0;i--){const ch=s[i];if(ch===")")d++;else if(ch==="(")d--;else if(d===0&&ops.includes(ch)){if(ch==="-"&&(i===0||"+-*/^(,<>=!".includes(s[i-1])))continue;return i;}}return -1;}
+function splitTopMul(s){let parts=[],d=0,start=0;for(let i=0;i<s.length;i++){const ch=s[i];if(ch==="(")d++;else if(ch===")")d--;else if(d===0&&ch==="*"){parts.push(s.slice(start,i));start=i+1;}}parts.push(s.slice(start));return parts;}
+function hasWholeOuterParens(s){if(!(s.startsWith("(")&&s.endsWith(")")))return false;let d=0;for(let i=0;i<s.length;i++){if(s[i]==="(")d++;else if(s[i]===")"){d--;if(d===0&&i<s.length-1)return false;}}return d===0;}
+function exprML(raw){let s=String(raw??"").trim().replace(/−/g,"-").replace(/×/g,"*").replace(/÷/g,"/").replace(/π/g,"pi").replace(/\s+/g,"");if(!s)return"";let idx=findTopOp(s,["+","-"]);if(idx>0)return exprML(s.slice(0,idx))+mo(s[idx])+exprML(s.slice(idx+1));const mul=splitTopMul(s);if(mul.length>1)return mul.map(exprML).join("");idx=findTopOp(s,["/"]);if(idx>0)return mfrac(exprML(s.slice(0,idx)),exprML(s.slice(idx+1)));idx=findTopOp(s,["^"]);if(idx>0)return msup(exprML(s.slice(0,idx)),exprML(s.slice(idx+1)));if(hasWholeOuterParens(s))return mrow(mo("("),exprML(s.slice(1,-1)),mo(")"));let coeff=s.match(/^(-?\d+(?:\.\d+)?)([A-Za-z]+)$/);if(coeff)return (Number(coeff[1])===-1?mo("-"):(Number(coeff[1])===1?"":mn(coeff[1])))+coeff[2].split("").map(ch=>mi(ch)).join("");if(/^-?\d+(?:\.\d+)?$/.test(s))return s[0]==="-"?mo("-")+mn(s.slice(1)):mn(s);if(/^[A-Za-z]+$/.test(s))return s.split("").map(ch=>mi(ch)).join("");return `<mtext>${escapeHtml(s)}</mtext>`;}
+function splitRelations(raw){let s=String(raw??"").replace(/≤/g,"<=").replace(/≥/g,">=").replace(/≠/g,"!=");let parts=[],ops=[],d=0,start=0;for(let i=0;i<s.length;i++){const ch=s[i];if(ch==="(")d++;else if(ch===")")d--;else if(d===0){const two=s.slice(i,i+2);if(["<=",">=","!="].includes(two)){parts.push(s.slice(start,i));ops.push(two);start=i+2;i++;continue;}if(["<",">","="].includes(ch)){parts.push(s.slice(start,i));ops.push(ch);start=i+1;}}}parts.push(s.slice(start));return{parts,ops};}
+function mathHTML(raw,display="inline"){const rel=splitRelations(raw);let body;if(rel.ops.length){body=exprML(rel.parts[0]);for(let i=0;i<rel.ops.length;i++){body+=mo(rel.ops[i])+exprML(rel.parts[i+1]);}}else body=exprML(raw);const cls=display==="block"?"mathline":"math-inline";return `<span class="${cls}"><math xmlns="${MNS}" display="${display}"><mrow>${body}</mrow></math></span>`;}
+function staticField(html){return{kind:"static",html};}
+function textField(label="",placeholder="answer",buttons=false){return{kind:"text",id:newId("t"),labelHtml:label?escapeHtml(label):"",placeholder,buttons};}
+function numberField(label="",placeholder="answer"){return{kind:"number",id:newId("n"),labelHtml:label?escapeHtml(label):"",placeholder};}
+function symbolField(labelHtml=""){return{kind:"symbol",id:newId("s"),labelHtml};}
+function choiceField(options){return{kind:"choice",id:newId("ch"),options};}
+function numberlineField(target,min=-10,max=10){return{kind:"numberline",id:newId("nl"),target,min,max};}
+function pointlineField(values,target){return{kind:"pointline",id:newId("pl"),values,target};}
+function makePart({marks,promptHtml,fields,revealHtml,mark}){return{marks,promptHtml,fields:fields||[],revealHtml:revealHtml||"",mark};}
+function makeQuestion(topicCode,bankLabel,paperMode,parts){return{topicCode,bankLabel,paperMode,parts,marksTotal:parts.reduce((s,p)=>s+p.marks,0)};}
+function renderField(f){if(f.kind==="static")return `<span class="inputlabel">${f.html}</span>`;if(f.kind==="number")return `${f.labelHtml?`<span class="inputlabel">${f.labelHtml}</span>`:""}<input id="${f.id}" type="text" inputmode="decimal" placeholder="${escapeHtml(f.placeholder||"answer")}"/>`;if(f.kind==="text"){const input=`${f.labelHtml?`<span class="inputlabel">${f.labelHtml}</span>`:""}<input id="${f.id}" class="${f.buttons?"widefield":""}" type="text" placeholder="${escapeHtml(f.placeholder||"answer")}"/>`;if(!f.buttons)return input;return `<span class="ineqwrap">${input}<span class="ineqbuttons" data-target="${f.id}"><button type="button" class="symbtn" data-sym=" < ">&lt;</button><button type="button" class="symbtn" data-sym=" ≤ ">≤</button><button type="button" class="symbtn" data-sym=" > ">&gt;</button><button type="button" class="symbtn" data-sym=" ≥ ">≥</button><button type="button" class="symbtn" data-sym=" ≠ ">≠</button></span></span>`;}if(f.kind==="symbol")return `${f.labelHtml?`<span class="inputlabel">${f.labelHtml}</span>`:""}<select id="${f.id}"><option value="">symbol</option><option value="<">&lt;</option><option value=">">&gt;</option><option value="<=">≤</option><option value=">=">≥</option><option value="=">=</option><option value="!=">≠</option></select>`;if(f.kind==="choice")return `<div class="choicegroup" id="${f.id}_wrap">${f.options.map((o,i)=>`<label class="choicecard"><input type="radio" name="${f.id}" value="${escapeHtml(o.value)}"/><span class="optletter">${String.fromCharCode(65+i)}.</span><span class="optlabel">${o.labelHtml}</span></label>`).join("")}</div>`;if(f.kind==="numberline")return `<div id="${f.id}" class="numberline-host"></div>`;if(f.kind==="pointline")return `<div id="${f.id}" class="pointline-host"></div>`;return"";}
+function partNeedsFullWidth(p){return p.fields.some(f=>["choice","numberline","pointline"].includes(f.kind));}
+function renderInput(part){const allSymbolLine=part.fields.length>0&&part.fields.every(f=>["static","symbol"].includes(f.kind));if(allSymbolLine){return `<div class="fieldstack"><div class="fieldrow compoundrow">${part.fields.map(renderField).join("")}</div></div>`;}return `<div class="fieldstack">${part.fields.map(f=>`<div class="fieldrow">${renderField(f)}</div>`).join("")}</div>`;}
+function setupSymbolButtons(){document.querySelectorAll(".ineqbuttons .symbtn").forEach(btn=>{btn.addEventListener("click",()=>{const target=btn.closest(".ineqbuttons").dataset.target;const input=document.getElementById(target);if(!input)return;const sym=btn.dataset.sym;const start=input.selectionStart??input.value.length;const end=input.selectionEnd??input.value.length;input.value=input.value.slice(0,start)+sym+input.value.slice(end);const pos=start+sym.length;input.focus();input.setSelectionRange(pos,pos);});});}
+const WIDGETS=new Map();
+class InteractiveNumberLine {
+  constructor(host, target, opts = {}) {
+    this.host = host;
+    this.target = JSON.parse(JSON.stringify(target));
+    this.min = opts.min ?? -10;
+    this.max = opts.max ?? 10;
+    this.tickStep = 1;
+    this.width = 760;
+    this.height = 225;
+    this.padX = 54;
+    this.axisY = 96;
+    this.state = this.defaultState(target);
+    this.dragging = null;
+    this.downPoint = null;
+    this.moved = false;
+    this.build();
+    this.render();
+  }
+
+  defaultState(target) {
+    switch (target.mode) {
+      case 'ray-right': return { mode: 'ray-right', a: 0, aClosed: false };
+      case 'ray-left': return { mode: 'ray-left', a: 0, aClosed: false };
+      case 'interval': return { mode: 'interval', a: -2, b: 2, aClosed: false, bClosed: false };
+      case 'outside': return { mode: 'outside', a: -2, b: 2, aClosed: false, bClosed: false };
+      default: return { mode: 'interval', a: -2, b: 2, aClosed: false, bClosed: false };
+    }
+  }
+
+  getStoredPair() {
+    const s = this.getNormalizedState();
+    if (s.mode === 'interval' || s.mode === 'outside') {
+      this.storedPair = { a: s.a, b: s.b, aClosed: !!s.aClosed, bClosed: !!s.bClosed };
+      return this.storedPair;
+    }
+    if (this.storedPair) return JSON.parse(JSON.stringify(this.storedPair));
+    return { a: -2, b: 2, aClosed: false, bClosed: false };
+  }
+
+  toggleArrow(side) {
+    const s = this.getNormalizedState();
+    const pair = this.getStoredPair();
+
+    if (side === 'left') {
+      if (s.mode === 'ray-left') {
+        this.state.mode = 'interval';
+        this.state.a = pair.a;
+        this.state.aClosed = pair.aClosed;
+        this.state.b = pair.b;
+        this.state.bClosed = pair.bClosed;
+      } else if (s.mode === 'ray-right') {
+        this.state.mode = 'outside';
+        this.state.a = pair.a;
+        this.state.aClosed = pair.aClosed;
+        this.state.b = pair.b;
+        this.state.bClosed = pair.bClosed;
+      } else if (s.mode === 'outside') {
+        this.state.mode = 'ray-right';
+        this.state.a = pair.b;
+        this.state.aClosed = pair.bClosed;
+        delete this.state.b;
+        delete this.state.bClosed;
+      } else {
+        this.state.mode = 'ray-left';
+        this.state.a = pair.a;
+        this.state.aClosed = pair.aClosed;
+        delete this.state.b;
+        delete this.state.bClosed;
+      }
+    } else {
+      if (s.mode === 'ray-right') {
+        this.state.mode = 'interval';
+        this.state.a = pair.a;
+        this.state.aClosed = pair.aClosed;
+        this.state.b = pair.b;
+        this.state.bClosed = pair.bClosed;
+      } else if (s.mode === 'ray-left') {
+        this.state.mode = 'outside';
+        this.state.a = pair.a;
+        this.state.aClosed = pair.aClosed;
+        this.state.b = pair.b;
+        this.state.bClosed = pair.bClosed;
+      } else if (s.mode === 'outside') {
+        this.state.mode = 'ray-left';
+        this.state.a = pair.a;
+        this.state.aClosed = pair.aClosed;
+        delete this.state.b;
+        delete this.state.bClosed;
+      } else {
+        this.state.mode = 'ray-right';
+        this.state.a = pair.b;
+        this.state.aClosed = pair.bClosed;
+        delete this.state.b;
+        delete this.state.bClosed;
+      }
+    }
+    this.render();
+  }
+
+  build() {
+    this.host.innerHTML = '';
+    this.root = document.createElement('div');
+    this.root.className = 'nl-widget';
+
+    this.modeRow = document.createElement('div');
+    this.modeRow.className = 'nl-modes';
+    const modes = [
+      ['ray-left', 'Left arrow'],
+      ['ray-right', 'Right arrow'],
+      ['interval', 'Interval'],
+      ['outside', 'Outside']
+    ];
+    this.modeButtons = {};
+    modes.forEach(([mode, label]) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'mode-btn';
+      btn.textContent = label;
+      btn.addEventListener('click', () => {
+        if (mode === 'ray-left') {
+          this.toggleArrow('left');
+          return;
+        }
+        if (mode === 'ray-right') {
+          this.toggleArrow('right');
+          return;
+        }
+        if (mode === 'interval') {
+          const pair = this.getStoredPair();
+          this.state.mode = 'interval';
+          this.state.a = pair.a;
+          this.state.aClosed = pair.aClosed;
+          this.state.b = pair.b;
+          this.state.bClosed = pair.bClosed;
+          this.render();
+          return;
+        }
+        const pair = this.getStoredPair();
+        this.state.mode = 'outside';
+        this.state.a = pair.a;
+        this.state.aClosed = pair.aClosed;
+        this.state.b = pair.b;
+        this.state.bClosed = pair.bClosed;
+        this.render();
+      });
+      this.modeButtons[mode] = btn;
+      this.modeRow.appendChild(btn);
+    });
+
+    this.hint = document.createElement('div');
+    this.hint.className = 'nl-hint';
+    this.hint.textContent = 'Drag endpoints. Click a circle to toggle open / closed.';
+
+    this.svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    this.svg.setAttribute('viewBox', `0 0 ${this.width} ${this.height}`);
+    this.svg.classList.add('nl-svg');
+
+    this.readout = document.createElement('div');
+    this.readout.className = 'nl-readout';
+
+    this.resetBtn = document.createElement('button');
+    this.resetBtn.type = 'button';
+    this.resetBtn.className = 'soft-btn small';
+    this.resetBtn.textContent = 'Reset line';
+    this.resetBtn.addEventListener('click', () => {
+      this.state = this.defaultState(this.target);
+      this.render();
+    });
+
+    const footer = document.createElement('div');
+    footer.className = 'nl-footer';
+    footer.append(this.readout, this.resetBtn);
+
+    this.root.append(this.modeRow, this.hint, this.svg, footer);
+    this.host.appendChild(this.root);
+  }
+
+  xFor(value) {
+    const t = (value - this.min) / (this.max - this.min);
+    return this.padX + t * (this.width - this.padX * 2);
+  }
+
+  valueFor(x) {
+    const t = (x - this.padX) / (this.width - this.padX * 2);
+    const raw = this.min + t * (this.max - this.min);
+    const snapped = Math.round(raw / this.tickStep) * this.tickStep;
+    return Math.max(this.min, Math.min(this.max, snapped));
+  }
+
+  setState(newState) {
+    this.state = JSON.parse(JSON.stringify(newState));
+    this.render();
+  }
+
+  getNormalizedState() {
+    const s = JSON.parse(JSON.stringify(this.state));
+    if (s.mode === 'interval' || s.mode === 'outside') {
+      if (s.a > s.b) {
+        [s.a, s.b] = [s.b, s.a];
+        [s.aClosed, s.bClosed] = [s.bClosed, s.aClosed];
+      }
+    }
+    return s;
+  }
+
+  notationString() {
+    const s = this.getNormalizedState();
+    const fmt = (n) => n === Infinity ? '∞' : n === -Infinity ? '−∞' : String(n);
+    if (s.mode === 'ray-right') return `x ${s.aClosed ? '≥' : '>'} ${s.a}`;
+    if (s.mode === 'ray-left') return `x ${s.aClosed ? '≤' : '<'} ${s.a}`;
+    if (s.mode === 'interval') return `${s.a}${s.aClosed ? ' ≤ ' : ' < '}x${s.bClosed ? ' ≤ ' : ' < '}${s.b}`;
+    if (s.mode === 'outside') {
+      if (s.a === s.b && !s.aClosed && !s.bClosed) return `x ≠ ${s.a}`;
+      return `x ${s.aClosed ? '≤' : '<'} ${s.a} or x ${s.bClosed ? '≥' : '>'} ${s.b}`;
+    }
+    return '';
+  }
+
+  render() {
+    const s = this.getNormalizedState();
+    Object.entries(this.modeButtons).forEach(([mode, btn]) => {
+      let active = false;
+      if (mode === 'ray-left') active = (s.mode === 'ray-left' || s.mode === 'outside');
+      else if (mode === 'ray-right') active = (s.mode === 'ray-right' || s.mode === 'outside');
+      else active = (s.mode === mode);
+      btn.classList.toggle('active', active);
+    });
+    this.readout.innerHTML = '';
+
+    const svg = this.svg;
+    while (svg.firstChild) svg.removeChild(svg.firstChild);
+
+    // defs
+    const defs = document.createElementNS('http://www.w3.org/2000/svg', 'defs');
+
+    const mkRight = document.createElementNS('http://www.w3.org/2000/svg', 'marker');
+    mkRight.setAttribute('id', 'arrowhead-right');
+    mkRight.setAttribute('markerWidth', '6');
+    mkRight.setAttribute('markerHeight', '6');
+    mkRight.setAttribute('refX', '5.5');
+    mkRight.setAttribute('refY', '3');
+    mkRight.setAttribute('orient', 'auto');
+    const pathRight = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+    pathRight.setAttribute('d', 'M0,0 L6,3 L0,6 z');
+    pathRight.setAttribute('fill', '#1d4ed8');
+    mkRight.appendChild(pathRight);
+
+    const mkLeft = document.createElementNS('http://www.w3.org/2000/svg', 'marker');
+    mkLeft.setAttribute('id', 'arrowhead-left');
+    mkLeft.setAttribute('markerWidth', '6');
+    mkLeft.setAttribute('markerHeight', '6');
+    mkLeft.setAttribute('refX', '0.5');
+    mkLeft.setAttribute('refY', '3');
+    mkLeft.setAttribute('orient', 'auto');
+    const pathLeft = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+    pathLeft.setAttribute('d', 'M6,0 L0,3 L6,6 z');
+    pathLeft.setAttribute('fill', '#1d4ed8');
+    mkLeft.appendChild(pathLeft);
+
+    defs.appendChild(mkRight);
+    defs.appendChild(mkLeft);
+    svg.appendChild(defs);
+
+    // axis
+    const axis = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+    axis.setAttribute('x1', this.xFor(this.min));
+    axis.setAttribute('x2', this.xFor(this.max));
+    axis.setAttribute('y1', this.axisY);
+    axis.setAttribute('y2', this.axisY);
+    axis.setAttribute('class', 'axis-line');
+    svg.appendChild(axis);
+
+    // ticks
+    for (let v = this.min; v <= this.max; v += this.tickStep) {
+      const x = this.xFor(v);
+      const tick = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+      tick.setAttribute('x1', x);
+      tick.setAttribute('x2', x);
+      tick.setAttribute('y1', this.axisY - 8);
+      tick.setAttribute('y2', this.axisY + 8);
+      tick.setAttribute('class', 'tick');
+      svg.appendChild(tick);
+
+      const label = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+      label.setAttribute('x', x);
+      label.setAttribute('y', this.axisY + 40);
+      label.setAttribute('text-anchor', 'middle');
+      label.setAttribute('class', 'tick-label');
+      label.textContent = String(v).replace('-', '−');
+      svg.appendChild(label);
+    }
+
+    // solution line(s)
+    const addSeg = (x1, x2, arrowStart = false, arrowEnd = false) => {
+      const seg = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+      seg.setAttribute('x1', x1);
+      seg.setAttribute('x2', x2);
+      seg.setAttribute('y1', this.axisY);
+      seg.setAttribute('y2', this.axisY);
+      seg.setAttribute('class', 'solution-line');
+      if (arrowStart) seg.setAttribute('marker-start', 'url(#arrowhead-left)');
+      if (arrowEnd) seg.setAttribute('marker-end', 'url(#arrowhead-right)');
+      svg.appendChild(seg);
+    };
+
+    if (s.mode === 'ray-right') {
+      addSeg(this.xFor(s.a), this.xFor(this.max), false, true);
+      this.drawHandle('a', s.a, s.aClosed, 'boundary');
+    } else if (s.mode === 'ray-left') {
+      addSeg(this.xFor(this.min), this.xFor(s.a), true, false);
+      this.drawHandle('a', s.a, s.aClosed, 'boundary');
+    } else if (s.mode === 'interval') {
+      addSeg(this.xFor(s.a), this.xFor(s.b), false, false);
+      this.drawHandle('a', s.a, s.aClosed, 'left');
+      this.drawHandle('b', s.b, s.bClosed, 'right');
+    } else if (s.mode === 'outside') {
+      addSeg(this.xFor(this.min), this.xFor(s.a), true, false);
+      addSeg(this.xFor(s.b), this.xFor(this.max), false, true);
+      if (s.a === s.b) {
+        this.drawCombinedHandle(s.a, s.aClosed && s.bClosed);
+      } else {
+        this.drawHandle('a', s.a, s.aClosed, 'left');
+        this.drawHandle('b', s.b, s.bClosed, 'right');
+      }
+    }
+  }
+
+  drawCombinedHandle(value, closed) {
+    const x = this.xFor(value);
+    const y = this.axisY;
+    const circle = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+    circle.setAttribute('cx', x);
+    circle.setAttribute('cy', y);
+    circle.setAttribute('r', 13);
+    circle.setAttribute('class', closed ? 'handle closed' : 'handle open');
+    circle.style.cursor = 'pointer';
+
+    const label = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+    label.setAttribute('x', x);
+    label.setAttribute('y', y - 28);
+    label.setAttribute('text-anchor', 'middle');
+    label.setAttribute('class', 'endpoint-value');
+    label.textContent = String(value).replace('-', '−');
+
+    const onDown = (ev) => {
+      ev.preventDefault();
+      this.dragging = 'both';
+      this.downPoint = { x: ev.clientX, y: ev.clientY };
+      this.moved = false;
+      window.addEventListener('pointermove', onMove);
+      window.addEventListener('pointerup', onUp, { once: true });
+    };
+    const onMove = (ev) => {
+      if (!this.dragging) return;
+      if (Math.abs(ev.clientX - this.downPoint.x) > 3 || Math.abs(ev.clientY - this.downPoint.y) > 3) this.moved = true;
+      const rect = this.svg.getBoundingClientRect();
+      const sx = ((ev.clientX - rect.left) / rect.width) * this.width;
+      const snapped = this.valueFor(sx);
+      this.state.a = snapped;
+      this.state.b = snapped;
+      this.render();
+    };
+    const onUp = () => {
+      window.removeEventListener('pointermove', onMove);
+      this.dragging = null;
+      if (!this.moved) {
+        this.state.aClosed = !this.state.aClosed;
+        this.state.bClosed = this.state.aClosed;
+        this.render();
+      }
+    };
+
+    circle.addEventListener('pointerdown', onDown);
+    label.addEventListener('pointerdown', onDown);
+
+    this.svg.appendChild(label);
+    this.svg.appendChild(circle);
+  }
+
+  drawHandle(key, value, closed, side) {
+    const x = this.xFor(value);
+    const y = this.axisY;
+    const circle = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+    circle.setAttribute('cx', x);
+    circle.setAttribute('cy', y);
+    circle.setAttribute('r', 13);
+    circle.setAttribute('class', closed ? 'handle closed' : 'handle open');
+    circle.style.cursor = 'pointer';
+
+    const label = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+    label.setAttribute('x', x);
+    label.setAttribute('y', y - 28);
+    label.setAttribute('text-anchor', 'middle');
+    label.setAttribute('class', 'endpoint-value');
+    label.textContent = String(value).replace('-', '−');
+
+    const onDown = (ev) => {
+      ev.preventDefault();
+      this.dragging = key;
+      this.downPoint = { x: ev.clientX, y: ev.clientY };
+      this.moved = false;
+      window.addEventListener('pointermove', onMove);
+      window.addEventListener('pointerup', onUp, { once: true });
+    };
+    const onMove = (ev) => {
+      if (!this.dragging) return;
+      if (Math.abs(ev.clientX - this.downPoint.x) > 3 || Math.abs(ev.clientY - this.downPoint.y) > 3) this.moved = true;
+      const rect = this.svg.getBoundingClientRect();
+      const sx = ((ev.clientX - rect.left) / rect.width) * this.width;
+      const snapped = this.valueFor(sx);
+      this.state[key] = snapped;
+      if ((this.state.mode === 'interval' || this.state.mode === 'outside') && this.state.a > this.state.b) {
+        [this.state.a, this.state.b] = [this.state.b, this.state.a];
+        [this.state.aClosed, this.state.bClosed] = [this.state.bClosed, this.state.aClosed];
+        this.dragging = this.dragging === 'a' ? 'b' : 'a';
+      }
+      this.render();
+    };
+    const onUp = (ev) => {
+      window.removeEventListener('pointermove', onMove);
+      this.dragging = null;
+      if (!this.moved) {
+        const prop = key + 'Closed';
+        this.state[prop] = !this.state[prop];
+        this.render();
+      }
+    };
+
+    circle.addEventListener('pointerdown', onDown);
+    label.addEventListener('pointerdown', onDown);
+
+    this.svg.appendChild(label);
+    this.svg.appendChild(circle);
+  }
+
+  score(marks) {
+    const s = this.getNormalizedState();
+    const t = JSON.parse(JSON.stringify(this.target));
+    if ((t.mode === 'interval' || t.mode === 'outside') && t.a > t.b) {
+      [t.a, t.b] = [t.b, t.a];
+      [t.aClosed, t.bClosed] = [t.bClosed, t.aClosed];
+    }
+    let got = 0;
+    if (marks <= 1) {
+      const exact = JSON.stringify(s) === JSON.stringify(t);
+      return { marks: exact ? 1 : 0, maxMarks: marks, message: exact ? 'Correct number line.' : 'Check the boundary, open/closed circle, and shading direction. Common mistakes are using a closed circle for a strict inequality or shading the wrong way.' };
+    }
+    if (t.mode === 'ray-left' || t.mode === 'ray-right') {
+      if (s.a === t.a) got += 1;
+      if (s.mode === t.mode && !!s.aClosed === !!t.aClosed) got += 1;
+      return { marks: Math.min(got, marks), maxMarks: marks, message: got === marks ? 'Correct number line.' : 'You may have the right boundary but the wrong circle or arrow direction. Common mistakes are open/closed circle confusion and shading left instead of right.' };
+    }
+    // interval / outside
+    const endpointsCorrect = s.a === t.a && s.b === t.b;
+    const structureCorrect = s.mode === t.mode && !!s.aClosed === !!t.aClosed && !!s.bClosed === !!t.bClosed;
+    if (endpointsCorrect) got += 1;
+    if (structureCorrect) got += 1;
+    if (marks >= 3 && endpointsCorrect && structureCorrect && s.mode === t.mode) got += 1;
+    return { marks: Math.min(got, marks), maxMarks: marks, message: got === marks ? 'Correct number line.' : 'Check the endpoints first, then the circle types and arrow directions. Common mistakes are including an excluded endpoint or shading outside instead of between.' };
+  }
+}
+
+class IntegerPointLine{
+  constructor(host, values, target){this.host=host;this.values=values.slice();this.target=target.slice();this.selected=new Set();this.render();}
+  render(){this.host.innerHTML=`<div class="point-widget"><div class="point-hint">Click only the integer solution points.</div><div class="point-axis">${this.values.map(v=>`<button type="button" class="pt-btn" data-v="${v}">${v}</button>`).join("")}</div></div>`;this.host.querySelectorAll(".pt-btn").forEach(btn=>btn.addEventListener("click",()=>{const v=Number(btn.dataset.v);if(this.selected.has(v)){this.selected.delete(v);btn.classList.remove("selected");}else{this.selected.add(v);btn.classList.add("selected");}}));}
+  getSelected(){return [...this.selected].sort((a,b)=>a-b);}
+  score(marks){const got=this.getSelected(),tar=this.target.slice().sort((a,b)=>a-b);const exact=got.length===tar.length&&got.every((v,i)=>v===tar[i]);if(exact)return{marks,maxMarks:marks,message:"Correct integer number line."};let common=got.filter(v=>tar.includes(v)).length;let extra=got.filter(v=>!tar.includes(v)).length;let missed=tar.filter(v=>!got.includes(v)).length;if(marks>=2&&common>=Math.max(1,tar.length-1)&&extra+missed<=2)return{marks:1,maxMarks:marks,message:"Partial credit: most solution points are correct. Common mistakes are including an excluded endpoint or missing one integer."};return{marks:0,maxMarks:marks,message:"Check that you select only the integer values in the solution set."};}
+}
+function initWidgets(){WIDGETS.clear();if(!current)return;current.parts.forEach(p=>p.fields.forEach(f=>{if(f.kind==="numberline"){const host=document.getElementById(f.id);if(host)WIDGETS.set(f.id,new InteractiveNumberLine(host,f.target,{min:f.min??-10,max:f.max??10}));}else if(f.kind==="pointline"){const host=document.getElementById(f.id);if(host)WIDGETS.set(f.id,new IntegerPointLine(host,f.values,f.target));}}));}
+function fieldEls(f){if(f.kind==="choice")return[document.getElementById(`${f.id}_wrap`)];if(f.kind==="numberline"||f.kind==="pointline")return[document.getElementById(f.id)];if(f.kind==="static")return[];return[document.getElementById(f.id)];}
+function setStatus(f,status){fieldEls(f).forEach(el=>{if(!el)return;el.classList.remove("ok","badinput","partial-input");if(status==="good")el.classList.add("ok");else if(status==="partial")el.classList.add("partial-input");else if(status==="bad")el.classList.add("badinput");});}
+function getValue(f){if(f.kind==="number")return asNum(document.getElementById(f.id)?.value);if(f.kind==="text")return String(document.getElementById(f.id)?.value??"").trim();if(f.kind==="symbol")return String(document.getElementById(f.id)?.value??"");if(f.kind==="choice"){const el=document.querySelector(`input[name="${f.id}"]:checked`);return el?el.value:"";}if(f.kind==="numberline"||f.kind==="pointline")return WIDGETS.get(f.id);return null;}
+function clearAllMarks(){if(!current)return;current.parts.forEach(p=>p.fields.forEach(f=>setStatus(f,"")));document.querySelectorAll(".partfb").forEach(el=>{el.className="partfb";el.innerHTML="";});}
+function choiceOptions(rng, opts){return rng.shuffle(opts.map(o=>typeof o==="string"?{value:o,labelHtml:escapeHtml(o)}:o));}
+function optionMath(value,label){return{value:String(value),labelHtml:label||mathHTML(String(value),"inline")};}
+function choicePart(rng,marks,promptHtml,options,correct,revealHtml){const f=choiceField(choiceOptions(rng,options));return makePart({marks,promptHtml,fields:[f],revealHtml:revealHtml||rawTextLine(`<b>Answer:</b> ${escapeHtml(String(correct))}`),mark(){const v=getValue(f);const ok=String(v)===String(correct);return{marks:ok?marks:0,maxMarks:marks,message:ok?"Correct.":"Check the choice carefully.",statuses:[{field:f,status:ok?"good":"bad"}]};}});}
+function numberPart(marks,promptHtml,correct,revealHtml,partials=[]){const f=numberField();return makePart({marks,promptHtml,fields:[f],revealHtml:revealHtml||rawTextLine(`<b>Answer:</b> ${mathHTML(fmt(correct),"inline")}`),mark(){const v=getValue(f);if(!Number.isFinite(v))return{marks:0,maxMarks:marks,message:"Enter a number.",statuses:[{field:f,status:"bad"}]};if(close(v,correct))return{marks,maxMarks:marks,message:"Correct.",statuses:[{field:f,status:"good"}]};for(const p of partials){if(close(v,p.value))return{marks:Math.min(p.marks,marks-1),maxMarks:marks,message:p.message,statuses:[{field:f,status:"partial"}]};}return{marks:0,maxMarks:marks,message:"Check the value.",statuses:[{field:f,status:"bad"}]};}});}
+function cleanMathText(s){let out=String(s??"").toLowerCase();out=out.replace(/[−–—]/g,"-").replace(/≤/g,"<=").replace(/≥/g,">=").replace(/≠/g,"!=").replace(/[×·]/g,"*").replace(/÷/g,"/");out=out.replace(/\bis\s+less\s+than\s+or\s+equal\s+to\b/g,"<=").replace(/\bless\s+than\s+or\s+equal\s+to\b/g,"<=").replace(/\bis\s+greater\s+than\s+or\s+equal\s+to\b/g,">=").replace(/\bgreater\s+than\s+or\s+equal\s+to\b/g,">=").replace(/\bis\s+not\s+equal\s+to\b/g,"!=").replace(/\bnot\s+equal\s+to\b/g,"!=").replace(/\bis\s+less\s+than\b/g,"<").replace(/\bless\s+than\b/g,"<").replace(/\bis\s+greater\s+than\b/g,">").replace(/\bgreater\s+than\b/g,">").replace(/\bat\s+most\b/g,"<=").replace(/\bat\s+least\b/g,">=").replace(/\bis\s+/g,"");out=out.replace(/=<|=>/g,m=>m==="=<"?"<=":">=");return out.replace(/\s+/g,"");}
+function normText(s){return cleanMathText(s).replace(/\*/g,"");}
+function stripOuterParensText(s){let out=String(s??"").trim();let changed=true;while(changed&&out.startsWith("(")&&out.endsWith(")")){changed=false;let d=0,ok=true;for(let i=0;i<out.length;i++){if(out[i]==="(")d++;else if(out[i]===")"){d--;if(d===0&&i<out.length-1){ok=false;break;}}}if(ok&&d===0){out=out.slice(1,-1);changed=true;}}return out;}
+function parseLinearExpr(raw){let s=stripOuterParensText(cleanMathText(raw));if(!s||/[<>=!]/.test(s))return null;s=s.replace(/\*/g,"");let terms=[];let start=0;for(let i=1;i<s.length;i++){if(s[i]==="+"||s[i]==="-"){terms.push(s.slice(start,i));start=i;}}terms.push(s.slice(start));let coef=0,constant=0,varName="";for(let term of terms){if(!term)continue;let sign=1;if(term[0]==="+")term=term.slice(1);else if(term[0]==="-"){sign=-1;term=term.slice(1);}if(!term)return null;const letters=(term.match(/[a-z]/g)||[]);if(letters.length){const unique=[...new Set(letters)];if(unique.length!==1)return null;const v=unique[0];const without=term.replace(v,"");if(/[a-z]/.test(without)||/[\/^()]/.test(without))return null;let c;if(without==="")c=1;else{c=Number(without);if(!Number.isFinite(c))return null;}if(varName&&varName!==v)return null;varName=v;coef+=sign*c;}else{if(/[\/^()]/.test(term))return null;const c=Number(term);if(!Number.isFinite(c))return null;constant+=sign*c;}}
+return{varName,coef,constant};}
+function linearSame(a,b){if(!a||!b)return false;const av=a.varName||"",bv=b.varName||"";if(av&&bv&&av!==bv)return false;if(av&&!bv&&!close(b.coef,0))return false;if(bv&&!av&&!close(a.coef,0))return false;return close(a.coef,b.coef,1e-8)&&close(a.constant,b.constant,1e-8);}
+function exprEquivalent(user,expected){const a=parseLinearExpr(user),b=parseLinearExpr(expected);return !!(a&&b&&linearSame(a,b));}
+function relationParts(raw){const s=cleanMathText(raw);let parts=[],ops=[],start=0;for(let i=0;i<s.length;i++){const two=s.slice(i,i+2);if(["<=",">=","!="].includes(two)){parts.push(s.slice(start,i));ops.push(two);start=i+2;i++;continue;}if(["<",">","="].includes(s[i])){parts.push(s.slice(start,i));ops.push(s[i]);start=i+1;}}parts.push(s.slice(start));return ops.length?{parts,ops}:null;}
+function subLin(a,b){return{varName:a.varName||b.varName,coef:a.coef-b.coef,constant:a.constant-b.constant};}
+function scaleLin(a,k){return{varName:a.varName,coef:a.coef*k,constant:a.constant*k};}
+function canonConstraint(left,op,right){let diff=subLin(left,right),sym=op;if(sym===">"||sym===">="){diff=scaleLin(diff,-1);sym=sym===">"?"<":"<=";}if(sym==="="||sym==="!="){if(diff.coef<0||close(diff.coef,0)&&diff.constant<0)diff=scaleLin(diff,-1);}return{sym,varName:diff.varName||"",coef:diff.coef,constant:diff.constant};}
+function relationConstraints(raw){const rp=relationParts(raw);if(!rp)return null;const parsed=rp.parts.map(parseLinearExpr);if(parsed.some(x=>!x))return null;let cons=[];for(let i=0;i<rp.ops.length;i++)cons.push(canonConstraint(parsed[i],rp.ops[i],parsed[i+1]));return cons;}
+function constraintSame(a,b){return a&&b&&a.sym===b.sym&&(a.varName||"")===(b.varName||"")&&close(a.coef,b.coef,1e-8)&&close(a.constant,b.constant,1e-8);}
+function relationEquivalent(user,expected){const a=relationConstraints(user),b=relationConstraints(expected);if(!a||!b||a.length!==b.length)return false;const used=new Array(b.length).fill(false);for(const ca of a){let hit=-1;for(let i=0;i<b.length;i++){if(!used[i]&&constraintSame(ca,b[i])){hit=i;break;}}if(hit<0)return false;used[hit]=true;}return true;}
+function answerEquivalent(user,expected){if(normText(user)===normText(expected))return true;if(relationEquivalent(user,expected))return true;if(exprEquivalent(user,expected))return true;return false;}
+function textAcceptPart(marks,promptHtml,accepts,revealHtml,partials=[],buttons=false){const f=textField("","answer",buttons);return makePart({marks,promptHtml,fields:[f],revealHtml,mark(){const raw=getValue(f);if((accepts||[]).some(a=>answerEquivalent(raw,a)))return{marks,maxMarks:marks,message:"Correct.",statuses:[{field:f,status:"good"}]};for(const p of partials){if((p.accepts||[]).some(a=>answerEquivalent(raw,a)))return{marks:Math.min(p.marks,marks-1),maxMarks:marks,message:p.message,statuses:[{field:f,status:"partial"}]};}return{marks:0,maxMarks:marks,message:"Check the expression or inequality. Equivalent term order is accepted, so focus on the signs, constants and coefficients.",statuses:[{field:f,status:"bad"}]};}});}
+function symbolDropdownPart(marks,promptHtml,labels,answers,revealHtml){const fields=[];for(let i=0;i<answers.length;i++){if(labels[i])fields.push(staticField(labels[i]));fields.push(symbolField());}if(labels.length>answers.length&&labels[answers.length])fields.push(staticField(labels[answers.length]));return makePart({marks,promptHtml,fields,revealHtml,mark(){let got=0,statuses=[];let ansIndex=0;fields.forEach(f=>{if(f.kind!=="symbol")return;const ok=getValue(f)===answers[ansIndex];if(ok)got+=1;statuses.push({field:f,status:ok?"good":"bad"});ansIndex++;});return{marks:Math.min(got,marks),maxMarks:marks,message:got===marks?"Correct.":"Partial credit is awarded for each correct symbol. Common mistakes are swapping strict and inclusive signs or reversing the direction.",statuses};}});}
+function numberlinePart(marks,promptHtml,target,revealHtml,min=-10,max=10){const f=numberlineField(target,min,max);return makePart({marks,promptHtml,fields:[f],revealHtml,mark(){const w=getValue(f);const sc=w?w.score(marks):{marks:0,maxMarks:marks,message:"Number line not loaded."};return{...sc,statuses:[{field:f,status:sc.marks===marks?"good":(sc.marks>0?"partial":"bad")}]};}});}
+function pointLinePart(marks,promptHtml,values,target,revealHtml){const f=pointlineField(values,target);return makePart({marks,promptHtml,fields:[f],revealHtml,mark(){const w=getValue(f);const sc=w?w.score(marks):{marks:0,maxMarks:marks,message:"Point line not loaded."};return{...sc,statuses:[{field:f,status:sc.marks===marks?"good":(sc.marks>0?"partial":"bad")}]};}});}
+function listPart(marks,promptHtml,target,revealHtml){const f=textField("","e.g. 1, 2, 3",false);return makePart({marks,promptHtml,fields:[f],revealHtml,mark(){const raw=getValue(f);const vals=String(raw).split(/,|\s+/).filter(Boolean).map(Number).filter(Number.isFinite).sort((a,b)=>a-b);const tar=target.slice().sort((a,b)=>a-b);const exact=vals.length===tar.length&&vals.every((v,i)=>v===tar[i]);if(exact)return{marks,maxMarks:marks,message:"Correct list.",statuses:[{field:f,status:"good"}]};let common=vals.filter(v=>tar.includes(v)).length;let extra=vals.filter(v=>!tar.includes(v)).length;let missed=tar.filter(v=>!vals.includes(v)).length;if(marks>=2&&common>=Math.max(1,tar.length-1)&&extra+missed<=2)return{marks:1,maxMarks:marks,message:"Partial credit: most integers are correct. Common mistakes are including an excluded endpoint or missing one boundary value.",statuses:[{field:f,status:"partial"}]};return{marks:0,maxMarks:marks,message:"List the integer solutions in ascending order.",statuses:[{field:f,status:"bad"}]};}});}
+function twoNumberPart(marks,promptHtml,labels,answers,revealHtml){const f1=numberField(labels[0]||""),f2=numberField(labels[1]||"");return makePart({marks,promptHtml,fields:[f1,f2],revealHtml,mark(){const vals=[getValue(f1),getValue(f2)];let got=0,statuses=[];[f1,f2].forEach((f,i)=>{const ok=Number.isFinite(vals[i])&&close(vals[i],answers[i]);if(ok)got+=1;statuses.push({field:f,status:ok?"good":"bad"});});return{marks:Math.min(got,marks),maxMarks:marks,message:got===marks?"Correct.":"One mark is available for each correct value. Check endpoint inclusion and exclusion.",statuses};}});}
+function selectedLabel(f,value){const o=(f.options||[]).find(x=>String(x.value)===String(value));return o?o.labelHtml:escapeHtml(value);}
+function revealExpr(label,expr){return rawTextLine(`<b>${escapeHtml(label)}:</b> ${mathHTML(expr,"inline")}`);}
+function listReveal(label,arr){return rawTextLine(`<b>${escapeHtml(label)}:</b> ${escapeHtml(arr.join(", "))}`);}
+function boolChoice(rng,correct){return choiceOptions(rng,[{value:"Yes",labelHtml:"Yes"},{value:"No",labelHtml:"No"}]),correct?"Yes":"No";}
+function cmpSym(s){return s==="<="?"≤":s===">="?"≥":s==="!="?"≠":s;}
+function plainIneq(t){if(t.kind==="single")return `x${cmpSym(t.sym)}${fmt(t.num)}`;return `${fmt(t.left)}${cmpSym(t.leftSym)}x${cmpSym(t.rightSym)}${fmt(t.right)}`;}
+function ineqReveal(t){return revealExpr("Answer",plainIneq(t));}
+function parseIneq(raw){let s=cleanMathText(raw);let num="-?\\d+(?:\\.\\d+)?";const flip={"<":">",">":"<","<=":">=",">=":"<=","!=":"!="};function single(str){let m=str.match(new RegExp(`^x(<=|>=|<|>|!=)(${num})$`));if(m)return{kind:"single",sym:m[1],num:Number(m[2])};m=str.match(new RegExp(`^(${num})(<=|>=|<|>|!=)x$`));if(m)return{kind:"single",sym:flip[m[2]],num:Number(m[1])};return null;}function combine(a,b){if(!a||!b||a.kind!=="single"||b.kind!=="single")return null;const arr=[a,b];const lower=arr.find(t=>t.sym===">"||t.sym===">=");const upper=arr.find(t=>t.sym==="<"||t.sym==="<=");if(!lower||!upper)return null;return{kind:"compound",left:lower.num,leftSym:lower.sym===">="?"<=":"<",rightSym:upper.sym==="<="?"<=":"<",right:upper.num};}
+let m=s.match(new RegExp(`^(${num})(<|<=)x(<|<=)(${num})$`));if(m)return{kind:"compound",left:Number(m[1]),leftSym:m[2],rightSym:m[3],right:Number(m[4])};m=s.match(new RegExp(`^(${num})(>|>=)x(>|>=)(${num})$`));if(m)return{kind:"compound",left:Number(m[4]),leftSym:m[3]===">="?"<=":"<",rightSym:m[2]===">="?"<=":"<",right:Number(m[1])};if(s.includes("and")){const parts=s.split("and").filter(Boolean).map(single);return combine(parts[0],parts[1]);}return single(s);}
+function sameIneq(a,b){if(!a||!b||a.kind!==b.kind)return false;if(a.kind==="single")return a.sym===b.sym&&close(a.num,b.num);return a.leftSym===b.leftSym&&a.rightSym===b.rightSym&&close(a.left,b.left)&&close(a.right,b.right);}
+function boundsCorrect(a,b){if(!a||!b||a.kind!==b.kind)return false;if(a.kind==="single")return close(a.num,b.num);return close(a.left,b.left)&&close(a.right,b.right);}
+function ineqInputPart(marks,promptHtml,target,partials=[]){const f=textField("","e.g. x ≤ 5",true);return makePart({marks,promptHtml,fields:[f],revealHtml:ineqReveal(target),mark(){const p=parseIneq(getValue(f));if(sameIneq(p,target))return{marks,maxMarks:marks,message:"Correct inequality.",statuses:[{field:f,status:"good"}]};for(const part of partials){if(sameIneq(p,part.target))return{marks:Math.min(part.marks,marks-1),maxMarks:marks,message:part.message,statuses:[{field:f,status:"partial"}]};}if(boundsCorrect(p,target))return{marks:marks>1?marks-1:0,maxMarks:marks,message:"The boundary value is correct. Check the inequality direction or whether the endpoint is included.",statuses:[{field:f,status:marks>1?"partial":"bad"}]};return{marks:0,maxMarks:marks,message:"Check the inverse operation, sign direction, and boundary value.",statuses:[{field:f,status:"bad"}]};}});}
+function nlFromIneq(t){if(t.kind==="single"){if(t.sym==="<"||t.sym==="<=")return{mode:"ray-left",a:t.num,aClosed:t.sym==="<="};return{mode:"ray-right",a:t.num,aClosed:t.sym===">="};}return{mode:"interval",a:t.left,b:t.right,aClosed:t.leftSym==="<=",bClosed:t.rightSym==="<="};}
+function intSolutionsFromCompound(left,leftSym,rightSym,right,exclude=null){let start=leftSym==="<="?Math.ceil(left):Math.floor(left)+1;let end=rightSym==="<="?Math.floor(right):Math.ceil(right)-1;let arr=[];for(let x=start;x<=end;x++){if(exclude===null||x!==exclude)arr.push(x);}return arr;}
+function rangeAroundList(list,pad=2){const mnv=Math.min(...list),mxv=Math.max(...list);let vals=[];for(let x=mnv-pad;x<=mxv+pad;x++)vals.push(x);return vals;}
+function integerValuesShownForIneq(target,pad=3){let min,max;if(target.kind==="compound"){min=Math.floor(target.left)-pad;max=Math.ceil(target.right)+pad;}else{min=Math.floor(target.num)-pad;max=Math.ceil(target.num)+pad;}const values=[];for(let x=min;x<=max;x++)values.push(x);const solutions=values.filter(x=>{if(target.kind==="compound"){const leftOk=target.leftSym==="<="?x>=target.left:x>target.left;const rightOk=target.rightSym==="<="?x<=target.right:x<target.right;return leftOk&&rightOk;}return validForSingle(target.sym,target.num,x);});return{values,solutions};}
+function pointLineForIneqShown(marks,promptHtml,target,revealHtml,pad=3){const data=integerValuesShownForIneq(target,pad);return pointLinePart(marks,promptHtml,data.values,data.solutions,revealHtml||listReveal("Integer values shown that satisfy the inequality",data.solutions));}
+function nlTargetFromIntegerList(list){const arr=list.slice().sort((a,b)=>a-b);return{mode:"interval",a:arr[0],b:arr[arr.length-1],aClosed:true,bClosed:true};}
+function numberlineRevealFromList(list){const arr=list.slice().sort((a,b)=>a-b);return rawTextLine(`<b>Answer:</b> closed circles at ${arr[0]} and ${arr[arr.length-1]}, shaded between.`);}
+
+/* A22 */
+function randInterval(rng){const a=rng.int(-6,5),len=rng.int(3,6);return[a,a+len];}
+function symForClosed(closed){return closed?"<=":"<";}
+function closedWord(closed){return closed?"closed":"open";}function incWord(closed){return closed?"included":"excluded";}
+function validForSingle(sym,k,x){if(sym==="<")return x<k;if(sym==="<=")return x<=k;if(sym===">")return x>k;if(sym===">=")return x>=k;if(sym==="!=")return x!==k;return x===k;}
+function a22SymbolMeaning(rng){const k=rng.int(-6,9);const data=rng.choice([{phrase:`x is greater than or equal to ${k}`,sym:">="},{phrase:`x is less than or equal to ${k}`,sym:"<="},{phrase:`x is not equal to ${k}`,sym:"!="},{phrase:`x is greater than ${k}`,sym:">"},{phrase:`x is less than ${k}`,sym:"<"},{phrase:`x is at most ${k}`,sym:"<="},{phrase:`x is at least ${k}`,sym:">="}]);const opts=["<",">","<=",">=","!=","="];const labels=opts.map(s=>optionMath(`x${s}${k}`,mathHTML(`x${s}${k}`,"inline")));return choicePart(rng,1,textLine(`Which option means “${data.phrase}”?`),labels,`x${data.sym}${k}`,revealExpr("Answer",`x${data.sym}${k}`));}
+function a22TrueFalse(rng){const n=rng.int(-6,8);const kind=rng.choice(["neqFalse","ltFalse","leTrue","gtFalse","neqTrue"]);let stmt,truth;if(kind==="neqFalse"){stmt=`${n}!=${n}`;truth=false;}else if(kind==="ltFalse"){stmt=`${n}<${n}`;truth=false;}else if(kind==="leTrue"){stmt=`${n}<=${n}`;truth=true;}else if(kind==="gtFalse"){stmt=`${n}>${n}`;truth=false;}else{stmt=`${n}!=${n+1}`;truth=true;}return choicePart(rng,1,textLine("State whether this statement is true:")+mathHTML(stmt,"block"),[{value:"Yes",labelHtml:"Yes"},{value:"No",labelHtml:"No"}],truth?"Yes":"No",rawTextLine(`<b>Answer:</b> ${truth?"Yes":"No"}`));}
+function a22WordsToIneq(rng){const k=rng.int(-5,9);const data=rng.choice([{words:`x is less than ${k}`,ans:`x<${k}`,target:{kind:"single",sym:"<",num:k}},{words:`x is at most ${k}`,ans:`x<=${k}`,target:{kind:"single",sym:"<=",num:k}},{words:`x is greater than ${k}`,ans:`x>${k}`,target:{kind:"single",sym:">",num:k}},{words:`x is at least ${k}`,ans:`x>=${k}`,target:{kind:"single",sym:">=",num:k}}]);const wrong=[`x>${k}`,`x<${k}`,`x>=${k}`,`x<=${k}`].filter(x=>x!==data.ans);return choicePart(rng,1,textLine("Which inequality means:")+textLine(data.words),[data.ans,...wrong].map(x=>optionMath(x)),data.ans,ineqReveal(data.target));}
+function a22NumberLineDescChoice(rng){const k=rng.int(-6,8);const dir=rng.choice(["left","right"]),closed=rng.choice([true,false]);const sym=dir==="left"?(closed?"<=":"<"):(closed?">=":">");const ans=`x${sym}${k}`;const opts=[`x<${k}`,`x<=${k}`,`x>${k}`,`x>=${k}`];return choicePart(rng,1,textLine(`A number line has a ${closedWord(closed)} circle at ${k} and is shaded to the ${dir}.`)+textLine("Which inequality does it show?"),opts.map(x=>optionMath(x)),ans,ineqReveal({kind:"single",sym,num:k}));}
+function a22Membership(rng){const k=rng.int(-4,6);const sym=rng.choice(["<","<=",">",">="]);let candidates=[k-3,k-2,k-1,k,k+1,k+2,k+3];let valid=candidates.filter(x=>validForSingle(sym,k,x));let invalid=candidates.filter(x=>!validForSingle(sym,k,x));let correct=rng.choice(valid);let opts=[correct,...rng.shuffle(invalid).slice(0,3)];return choicePart(rng,1,textLine("Which value is in the solution set of:")+mathHTML(`x${sym}${k}`,"block"),opts.map(x=>optionMath(x,mathHTML(String(x),"inline"))),String(correct),rawTextLine(`<b>Answer:</b> ${mathHTML(String(correct),"inline")}`));}
+function a22CompoundWords(rng){const[a,b]=randInterval(rng);const lc=rng.choice([true,false]),rc=rng.choice([true,false]);const phrase=`x is ${lc?"at least":"greater than"} ${a} and ${rc?"at most":"less than"} ${b}.`;const labels=[mathHTML(String(a),"inline"),mathHTML("x","inline"),mathHTML(String(b),"inline")];return symbolDropdownPart(2,textLine("Complete this inequality so that it means:")+textLine(phrase),labels,[symForClosed(lc),symForClosed(rc)],ineqReveal({kind:"compound",left:a,leftSym:symForClosed(lc),rightSym:symForClosed(rc),right:b}));}
+function a22MinGreatest(rng){const[a,b]=randInterval(rng);const lc=rng.choice([true,false]),rc=rng.choice([true,false]);const list=intSolutionsFromCompound(a,symForClosed(lc),symForClosed(rc),b);return twoNumberPart(2,textLine("x is an integer and")+mathHTML(`${a}${symForClosed(lc)}x${symForClosed(rc)}${b}`,"block")+textLine("Give the smallest possible value of x and the greatest possible value of x."),["Smallest:","Greatest:"],[list[0],list[list.length-1]],rawTextLine(`<b>Smallest:</b> ${list[0]}<br><b>Greatest:</b> ${list[list.length-1]}`));}
+function a22BoundaryFromList(rng){const[a,b]=randInterval(rng);const lc=rng.choice([true,false]),rc=rng.choice([true,false]);const list=intSolutionsFromCompound(a,symForClosed(lc),symForClosed(rc),b);const labels=[mathHTML(String(a),"inline"),mathHTML("x","inline"),mathHTML(String(b),"inline")];return symbolDropdownPart(2,textLine("For integer x, the solutions are:")+textLine(list.join(", "))+textLine("Complete the boundary inequality."),labels,[symForClosed(lc),symForClosed(rc)],ineqReveal({kind:"compound",left:a,leftSym:symForClosed(lc),rightSym:symForClosed(rc),right:b}));}
+function a22NotEqualCount(rng){const[a,b]=randInterval(rng);let list=intSolutionsFromCompound(a,"<=","<=",b);const ex=rng.choice(list.slice(1,-1));const final=list.filter(x=>x!==ex);return makeQuestion("A22","neq-count","shared",[
+  choicePart(rng,1,textLine(`x is an integer, ${a} ≤ x ≤ ${b} and x ≠ ${ex}.`)+textLine(`Is ${ex} in the solution set?`),[{value:"Yes",labelHtml:"Yes"},{value:"No",labelHtml:"No"}],"No",rawTextLine("<b>Answer:</b> No")),
+  numberPart(1,textLine("For this same solution set, how many values are in the solution set?"),final.length,rawTextLine(`<b>Answer:</b> ${final.length}`))
+]);}
+function a22NumberlineCompound(rng){const[a,b]=randInterval(rng);const lc=rng.choice([true,false]),rc=rng.choice([true,false]);return symbolDropdownPart(2,textLine(`A number line has a ${closedWord(lc)} circle at ${a} and a ${closedWord(rc)} circle at ${b}, shaded between them.`)+textLine("Complete the inequality."),[mathHTML(String(a),"inline"),mathHTML("x","inline"),mathHTML(String(b),"inline")],[symForClosed(lc),symForClosed(rc)],ineqReveal({kind:"compound",left:a,leftSym:symForClosed(lc),rightSym:symForClosed(rc),right:b}));}
+function a22CompoundListChoice(rng){const[a,b]=randInterval(rng);const lc=rng.choice([true,false]),rc=rng.choice([true,false]);const list=intSolutionsFromCompound(a,symForClosed(lc),symForClosed(rc),b);const wrong1=intSolutionsFromCompound(a,lc?"<":"<=",symForClosed(rc),b);const wrong2=intSolutionsFromCompound(a,symForClosed(lc),rc?"<":"<=",b);const wrong3=intSolutionsFromCompound(a,lc?"<":"<=",rc?"<":"<=",b);return makeQuestion("A22","compound-list","shared",[
+ symbolDropdownPart(2,textLine(`x is an integer. x is ${lc?"at least":"greater than"} ${a} and ${rc?"at most":"less than"} ${b}.`)+textLine("Complete the boundary inequality."),[mathHTML(String(a),"inline"),mathHTML("x","inline"),mathHTML(String(b),"inline")],[symForClosed(lc),symForClosed(rc)],ineqReveal({kind:"compound",left:a,leftSym:symForClosed(lc),rightSym:symForClosed(rc),right:b})),
+ choicePart(rng,1,textLine("Which list shows all possible values of x?"),[list,wrong1,wrong2,wrong3].map(arr=>({value:arr.join(","),labelHtml:escapeHtml(arr.join(", "))})),list.join(","),listReveal("Answer",list))
+]);}
+function a22NumberlineInclusion(rng){const[a,b]=randInterval(rng);const lc=rng.choice([true,false]),rc=rng.choice([true,false]);const ans=`${a}${symForClosed(lc)}x${symForClosed(rc)}${b}`;const opts=[ans,`${a}${symForClosed(!lc)}x${symForClosed(rc)}${b}`,`${a}${symForClosed(lc)}x${symForClosed(!rc)}${b}`,`${a}${symForClosed(!lc)}x${symForClosed(!rc)}${b}`];return makeQuestion("A22","numberline-inclusion","shared",[
+ choicePart(rng,1,textLine(`A number line has a ${closedWord(lc)} circle at ${a} and a ${closedWord(rc)} circle at ${b}, shaded between them.`)+textLine(`Is ${a} included in the solution set?`),[{value:"Yes",labelHtml:"Yes"},{value:"No",labelHtml:"No"}],lc?"Yes":"No",rawTextLine(`<b>Answer:</b> ${lc?"Yes":"No"}`)),
+ choicePart(rng,1,textLine(`Is ${b} included in the solution set?`),[{value:"Yes",labelHtml:"Yes"},{value:"No",labelHtml:"No"}],rc?"Yes":"No",rawTextLine(`<b>Answer:</b> ${rc?"Yes":"No"}`)),
+ choicePart(rng,1,textLine("Which inequality is correct?"),opts.map(x=>optionMath(x)),ans,ineqReveal({kind:"compound",left:a,leftSym:symForClosed(lc),rightSym:symForClosed(rc),right:b}))
+]);}
+function a22IntervalExcept(rng){const[a,b]=randInterval(rng);const list=intSolutionsFromCompound(a,"<=","<=",b);const ex=rng.choice(list.slice(1,-1));return makeQuestion("A22","interval-except","shared",[
+ symbolDropdownPart(2,textLine(`The solution set is all integers from ${a} to ${b} except ${ex}.`)+textLine("Complete the interval part of the solution set."),[mathHTML(String(a),"inline"),mathHTML("x","inline"),mathHTML(String(b),"inline")],["<=","<="],ineqReveal({kind:"compound",left:a,leftSym:"<=",rightSym:"<=",right:b})),
+ numberPart(1,textLine("Which value is excluded from the solution set?"),ex,rawTextLine(`<b>Answer:</b> ${ex}`))
+]);}
+function a22WordsMinMax(rng){const[a,b]=randInterval(rng);const lc=rng.choice([true,false]),rc=rng.choice([true,false]);const list=intSolutionsFromCompound(a,symForClosed(lc),symForClosed(rc),b);const correct=`${a}${symForClosed(lc)}x${symForClosed(rc)}${b}`;const opts=[correct,`${a}${symForClosed(!lc)}x${symForClosed(rc)}${b}`,`${a}${symForClosed(lc)}x${symForClosed(!rc)}${b}`,`${a}${symForClosed(!lc)}x${symForClosed(!rc)}${b}`];return makeQuestion("A22","words-minmax","shared",[
+ choicePart(rng,1,textLine("x is an integer.")+textLine(`x is ${lc?"at least":"greater than"} ${a} and ${rc?"at most":"less than"} ${b}.`)+textLine("Which inequality is correct?"),opts.map(x=>optionMath(x)),correct,ineqReveal({kind:"compound",left:a,leftSym:symForClosed(lc),rightSym:symForClosed(rc),right:b})),
+ numberPart(1,textLine("What is the smallest possible value of x?"),list[0],rawTextLine(`<b>Answer:</b> ${list[0]}`)),
+ numberPart(1,textLine("What is the greatest possible value of x?"),list[list.length-1],rawTextLine(`<b>Answer:</b> ${list[list.length-1]}`))
+]);}
+function a22NeqList(rng){const[a,b]=randInterval(rng);let base=intSolutionsFromCompound(a,"<","<",b);if(base.length<3)return a22NeqList(rng);const ex=rng.choice(base);const final=base.filter(x=>x!==ex);const wrong1=base,wrong2=[a,...final],wrong3=[...final,b];return makeQuestion("A22","neq-list","shared",[
+ choicePart(rng,1,textLine("x is an integer,")+mathHTML(`${a}<x<${b}`,"block")+textLine(`and x ≠ ${ex}.`)+textLine(`Is ${ex} in the solution set?`),[{value:"Yes",labelHtml:"Yes"},{value:"No",labelHtml:"No"}],"No",rawTextLine("<b>Answer:</b> No")),
+ numberPart(1,textLine("How many values are in the solution set?"),final.length,rawTextLine(`<b>Answer:</b> ${final.length}`)),
+ choicePart(rng,1,textLine("Which list is correct?"),[final,wrong1,wrong2,wrong3].map(arr=>({value:arr.join(","),labelHtml:escapeHtml(arr.join(", "))})),final.join(","),listReveal("Answer",final))
+]);}
+function a22FourMark(rng){return rng.float()<0.5?makeQuestion("A22","4M","shared",[a22SymbolMeaning(rng),...a22CompoundListChoice(rng).parts]):makeQuestion("A22","4M","shared",[a22WordsToIneq(rng),...a22NeqList(rng).parts]);}
+function a22FiveMark(rng){return rng.float()<0.5?makeQuestion("A22","5M","shared",[a22NumberlineCompound(rng),...a22NeqList(rng).parts]):makeQuestion("A22","5M","shared",[a22SymbolMeaning(rng),a22TrueFalse(rng),...a22CompoundListChoice(rng).parts]);}
+const A22_BUILDERS={1:[a22SymbolMeaning,a22TrueFalse,a22WordsToIneq,a22NumberLineDescChoice,a22Membership,a22SymbolMeaning,a22TrueFalse,a22WordsToIneq,a22NumberLineDescChoice,a22Membership],2:[a22CompoundWords,a22MinGreatest,a22BoundaryFromList,a22NotEqualCount,a22NumberlineCompound,a22CompoundWords,a22MinGreatest,a22BoundaryFromList,a22NotEqualCount,a22NumberlineCompound,a22BoundaryFromList,a22NotEqualCount],3:[(r)=>a22CompoundListChoice(r),(r)=>a22NumberlineInclusion(r),(r)=>a22IntervalExcept(r),(r)=>a22WordsMinMax(r),(r)=>a22NeqList(r),(r)=>a22CompoundListChoice(r),(r)=>a22NumberlineInclusion(r),(r)=>a22IntervalExcept(r),(r)=>a22WordsMinMax(r),(r)=>a22NeqList(r)],4:[a22FourMark,a22FourMark,a22FourMark,a22FourMark,a22FourMark,a22FourMark,a22FourMark,a22FourMark],5:[a22FiveMark,a22FiveMark,a22FiveMark,a22FiveMark,a22FiveMark,a22FiveMark,a22FiveMark,a22FiveMark]};
+function buildA22Question(marks,paper,rng){const b=rng.choice(A22_BUILDERS[marks]);const out=b(rng);if(out.topicCode){out.paperMode=paper;return out;}return makeQuestion("A22",`${marks}M`,paper,[out]);}
+/* A23 */
+function a23Ray(rng){const k=rng.int(-6,8);const sym=rng.choice(["<","<=",">",">="]);const target=nlFromIneq({kind:"single",sym,num:k});return numberlinePart(1,textLine("Represent this inequality on the number line.")+mathHTML(`x${sym}${k}`,"block"),target,rawTextLine(`<b>Answer:</b> ${sym.includes("=")?"closed":"open"} circle at ${k}, shaded ${sym[0]==="<"?"left":"right"}.`));}
+function a23Interval(rng,marks=2){const[a,b]=randInterval(rng);const lc=rng.choice([true,false]),rc=rng.choice([true,false]);const t={kind:"compound",left:a,leftSym:symForClosed(lc),rightSym:symForClosed(rc),right:b};return numberlinePart(marks,textLine("Represent this inequality on the number line.")+mathHTML(plainIneq(t),"block"),nlFromIneq(t),rawTextLine(`<b>Answer:</b> ${closedWord(lc)} at ${a}, ${closedWord(rc)} at ${b}, shaded between.`));}
+function a23NotEqual(rng,marks=2){const k=rng.int(-6,8);return numberlinePart(marks,textLine("Represent this inequality on the number line.")+mathHTML(`x!=${k}`,"block"),{mode:"outside",a:k,b:k,aClosed:false,bClosed:false},rawTextLine(`<b>Answer:</b> open circle at ${k}, shaded both left and right.`));}
+function a23IneqFromLine(rng){const k=rng.int(-6,8);const sym=rng.choice(["<","<=",">",">="]);const t={kind:"single",sym,num:k};return makeQuestion("A23","read-line","shared",[
+ numberlinePart(1,textLine("Create a number line with the described boundary.")+textLine(`${sym.includes("=")?"Closed":"Open"} circle at ${k}, shaded ${sym[0]==="<"?"left":"right"}.`),nlFromIneq(t),rawTextLine(`<b>Number line:</b> ${sym.includes("=")?"closed":"open"} at ${k}.`)),
+ ineqInputPart(1,textLine("Write the matching inequality."),t)
+]);}
+function a23IntervalWithList(rng){const[a,b]=randInterval(rng);const lc=rng.choice([true,false]),rc=rng.choice([true,false]);const t={kind:"compound",left:a,leftSym:symForClosed(lc),rightSym:symForClosed(rc),right:b};const list=intSolutionsFromCompound(a,t.leftSym,t.rightSym,b);const wrong1=intSolutionsFromCompound(a,lc?"<":"<=",t.rightSym,b);const wrong2=intSolutionsFromCompound(a,t.leftSym,rc?"<":"<=",b);return makeQuestion("A23","interval-list","shared",[
+ numberlinePart(2,textLine("Represent the inequality on the number line.")+mathHTML(plainIneq(t),"block"),nlFromIneq(t),rawTextLine(`<b>Number line:</b> ${closedWord(lc)} at ${a}, ${closedWord(rc)} at ${b}.`)),
+ choicePart(rng,1,textLine("Which list gives all integer solutions?"),[list,wrong1,wrong2,[a,...list,b]].map(arr=>({value:arr.join(","),labelHtml:escapeHtml(arr.join(", "))})),list.join(","),listReveal("Integer solutions",list))
+]);}
+function a23OutsideWithNotation(rng){const a=rng.int(-6,1),b=a+rng.int(3,7);const leftClosed=rng.choice([true,false]),rightClosed=rng.choice([true,false]);const target={mode:"outside",a,b,aClosed:leftClosed,bClosed:rightClosed};const ineqLeft=`x${leftClosed?"<=":"<"}${a}`;const ineqRight=`x${rightClosed?">=":">"}${b}`;const domainLeft=a-2,domainRight=b+2;let list=[];for(let x=domainLeft;x<=domainRight;x++){const okLeft=leftClosed?x<=a:x<a;const okRight=rightClosed?x>=b:x>b;if(okLeft||okRight)list.push(x);}return makeQuestion("A23","outside","shared",[
+ numberlinePart(2,textLine("Represent this inequality on the number line.")+mathHTML(ineqLeft,"inline")+rawTextLine(" or ")+mathHTML(ineqRight,"inline"),target,rawTextLine(`<b>Answer:</b> shade left of ${a} and right of ${b}.`)),
+ numberPart(1,textLine(`In the domain ${domainLeft} ≤ x ≤ ${domainRight}, x is an integer.`)+textLine("How many integer values satisfy the inequality?"),list.length,rawTextLine(`<b>Answer:</b> ${list.length}`))
+]);}
+function a23EndpointInclusion(rng){const[a,b]=randInterval(rng);const lc=rng.choice([true,false]),rc=rng.choice([true,false]);const t={kind:"compound",left:a,leftSym:symForClosed(lc),rightSym:symForClosed(rc),right:b};return makeQuestion("A23","endpoint","shared",[
+ numberlinePart(2,textLine("Represent the inequality on the number line.")+mathHTML(plainIneq(t),"block"),nlFromIneq(t),rawTextLine(`<b>Number line:</b> ${closedWord(lc)} at ${a}, ${closedWord(rc)} at ${b}.`)),
+ choicePart(rng,1,textLine(`Is ${a} included?`),[{value:"Yes",labelHtml:"Yes"},{value:"No",labelHtml:"No"}],lc?"Yes":"No",rawTextLine(`<b>Answer:</b> ${lc?"Yes":"No"}`)),
+ choicePart(rng,1,textLine(`Is ${b} included?`),[{value:"Yes",labelHtml:"Yes"},{value:"No",labelHtml:"No"}],rc?"Yes":"No",rawTextLine(`<b>Answer:</b> ${rc?"Yes":"No"}`))
+]);}
+function a23IntervalFour(rng){const q=a23IntervalWithList(rng);const t=q.parts[0].fields[0].target;const a=t.a,b=t.b;const list=intSolutionsFromCompound(a,t.aClosed?"<=":"<",t.bClosed?"<=":"<",b);return makeQuestion("A23","interval-four","shared",[
+ q.parts[0],
+ numberPart(1,textLine("Smallest integer solution:"),list[0],rawTextLine(`<b>Answer:</b> ${list[0]}`)),
+ numberPart(1,textLine("Greatest integer solution:"),list[list.length-1],rawTextLine(`<b>Answer:</b> ${list[list.length-1]}`))
+]);}
+function a23OutsideFour(rng){const q=a23OutsideWithNotation(rng);const t=q.parts[0].fields[0].target;return makeQuestion("A23","outside-four","shared",[
+ ...q.parts,
+ choicePart(rng,1,textLine(`Is ${t.a} included in the solution set?`),[{value:"Yes",labelHtml:"Yes"},{value:"No",labelHtml:"No"}],t.aClosed?"Yes":"No",rawTextLine(`<b>Answer:</b> ${t.aClosed?"Yes":"No"}`))
+]);}
+function a23Five(rng){const q=a23IntervalWithList(rng);const t=q.parts[0].fields[0].target;const a=t.a,b=t.b;const list=intSolutionsFromCompound(a,t.aClosed?"<=":"<",t.bClosed?"<=":"<",b);return makeQuestion("A23","5M","shared",[
+ q.parts[0],
+ numberPart(1,textLine("How many integer solutions satisfy the inequality?"),list.length,rawTextLine(`<b>Answer:</b> ${list.length}`)),
+ numberPart(1,textLine("Smallest integer solution:"),list[0],rawTextLine(`<b>Answer:</b> ${list[0]}`)),
+ numberPart(1,textLine("Greatest integer solution:"),list[list.length-1],rawTextLine(`<b>Answer:</b> ${list[list.length-1]}`))
+]);}
+const A23_BUILDERS={1:[a23Ray,a23Ray,a23Ray,a23Ray,a23Ray],2:[(r)=>a23Interval(r,2),(r)=>a23Interval(r,2),(r)=>a23Interval(r,2),(r)=>a23Interval(r,2),(r)=>a23Interval(r,2)],3:[a23IntervalWithList,a23OutsideWithNotation,a23IntervalWithList,a23OutsideWithNotation,a23IntervalWithList],4:[a23EndpointInclusion,a23IntervalFour,a23EndpointInclusion,a23OutsideFour,a23IntervalFour],5:[a23Five,a23Five,a23Five,a23Five,a23Five]};
+function buildA23Question(marks,paper,rng){const b=rng.choice(A23_BUILDERS[marks]);const out=b(rng);if(out.topicCode){out.paperMode=paper;return out;}return makeQuestion("A23",`${marks}M`,paper,[out]);}
+/* A24 */
+function coeffVal(rng,paper){return paper==="calc"?rng.choice([1.5,1.6,1.8,2.4,2.5,3.2,3.5,4.5]):rng.choice([2,3,4,5,6]);}
+function constVal(rng,paper,min=1,max=12){if(paper==="calc")return rng.choice([0.8,1.2,1.5,1.8,2.4,2.5,3.2,3.5,4.5,5.5,6.4,7.5,8.4,9.6]);return rng.int(min,max);}
+function chooseBoundary(rng,paper){return paper==="calc"?rng.choice([-4.5,-3.5,-2.5,-1.5,1.5,2.5,3.5,4.5,5.5,6.5]):rng.choice([-6,-5,-4,-3,-2,2,3,4,5,6,7,8]);}
+function solvePrompt(expr){return textLine("Solve the inequality.")+mathHTML(expr,"block");}
+function solveRepresentationPart(problem,marks=1){if(problem.paper==="calc")return pointLineForIneqShown(marks,textLine("Click every integer value shown that satisfies the solution."),problem.target);return numberlinePart(marks,textLine("Represent the solution on the number line."),nlFromIneq(problem.target),rawTextLine(`<b>Answer:</b> number line for ${mathHTML(plainIneq(problem.target),"inline")}`),-10,10);}
+function solvePartFromProblem(problem,marks){const parts=[];const isTwoSided=problem.target&&problem.target.kind==="compound";if(isTwoSided){parts.push(ineqInputPart(2,solvePrompt(problem.expr)+textLine("Write the solution as an inequality."),problem.target,problem.partials||[]));if(marks>=3)parts.push(solveRepresentationPart(problem,1));return makeQuestion("A24",marks>=3?"solve3":"solve2",problem.paper,parts);}if(marks===1){parts.push(ineqInputPart(1,solvePrompt(problem.expr),problem.target,problem.partials||[]));return makeQuestion("A24","solve1",problem.paper,parts);}parts.push(ineqInputPart(1,solvePrompt(problem.expr)+textLine("Write the solution as an inequality."),problem.target,problem.partials||[]));parts.push(solveRepresentationPart(problem,1));return makeQuestion("A24","solve2",problem.paper,parts);}
+function oneStepAdd(rng,paper){const b=constVal(rng,paper),ans=chooseBoundary(rng,paper),sym=rng.choice(["<","<=",">",">="]);return{paper,expr:`x+${fmt(b)}${sym}${fmt(ans+b)}`,target:{kind:"single",sym,num:ans},partials:[{target:{kind:"single",sym,num:ans+b},marks:1,message:"You may have used the number on the right as the boundary instead of subtracting the constant."}]};}
+function oneStepSub(rng,paper){const b=constVal(rng,paper),ans=chooseBoundary(rng,paper),sym=rng.choice(["<","<=",">",">="]);return{paper,expr:`x-${fmt(b)}${sym}${fmt(ans-b)}`,target:{kind:"single",sym,num:ans},partials:[{target:{kind:"single",sym,num:ans-b},marks:1,message:"You may have subtracted again instead of adding back the constant."}]};}
+function multPos(rng,paper){const a=coeffVal(rng,paper),ans=chooseBoundary(rng,paper),sym=rng.choice(["<","<=",">",">="]);return{paper,expr:`${fmt(a)}x${sym}${fmt(a*ans)}`,target:{kind:"single",sym,num:ans},partials:[{target:{kind:"single",sym,num:a*ans},marks:1,message:"You used the right-hand side as the boundary instead of dividing by the coefficient."}]};}
+function multNeg(rng,paper){const a=coeffVal(rng,paper),ans=chooseBoundary(rng,paper),rawSym=rng.choice(["<","<=",">",">="]);const flip={"<":">","<=":">=",">":"<",">=":"<="};return{paper,expr:`-${fmt(a)}x${rawSym}${fmt(-a*ans)}`,target:{kind:"single",sym:flip[rawSym],num:ans},partials:[{target:{kind:"single",sym:rawSym,num:ans},marks:1,message:"Partial credit: the boundary is correct, but the sign must reverse when dividing by a negative."},{target:{kind:"single",sym:flip[rawSym],num:-a*ans},marks:1,message:"You reversed the sign, but still need to divide by the coefficient."}]};}
+function twoStepPos(rng,paper){const a=coeffVal(rng,paper),b=constVal(rng,paper),ans=chooseBoundary(rng,paper),sym=rng.choice(["<","<=",">",">="]);const op=rng.choice([1,-1]);const expr=op>0?`${fmt(a)}x+${fmt(b)}${sym}${fmt(a*ans+b)}`:`${fmt(a)}x-${fmt(b)}${sym}${fmt(a*ans-b)}`;return{paper,expr,target:{kind:"single",sym,num:ans},partials:[{target:{kind:"single",sym,num:op>0?ans+b:ans-b},marks:1,message:"Check whether the constant should be added or subtracted before division."},{target:{kind:"single",sym,num:a*ans+(op>0?b:-b)},marks:1,message:"You have not divided by the coefficient yet."}]};}
+function twoStepNeg(rng,paper){const a=coeffVal(rng,paper),b=constVal(rng,paper),ans=chooseBoundary(rng,paper),rawSym=rng.choice(["<","<=",">",">="]);const flip={"<":">","<=":">=",">":"<",">=":"<="};return{paper,expr:`${fmt(b)}-${fmt(a)}x${rawSym}${fmt(b-a*ans)}`,target:{kind:"single",sym:flip[rawSym],num:ans},partials:[{target:{kind:"single",sym:rawSym,num:ans},marks:1,message:"The boundary is correct, but the sign must reverse when dividing by a negative coefficient."}]};}
+function divisionProblem(rng,paper){let d,ans,rhs;if(paper==="calc"){d=rng.choice([2.5,4,5]);ans=rng.choice([2.5,3.5,4.5,5.5]);rhs=ans/d;}else{const p=rng.choice([{d:2,rhs:1},{d:2,rhs:2},{d:2,rhs:3},{d:2,rhs:4},{d:3,rhs:1},{d:3,rhs:2},{d:3,rhs:3},{d:4,rhs:1},{d:4,rhs:2},{d:5,rhs:1}]);d=p.d;rhs=p.rhs;ans=d*rhs;}const sym=rng.choice(["<","<=",">",">="]);return{paper,expr:`x/${fmt(d)}${sym}${fmt(rhs)}`,target:{kind:"single",sym,num:ans},partials:[{target:{kind:"single",sym,num:rhs},marks:1,message:"You need to multiply by the denominator to find x."}]};}
+function twoSided(rng,paper){const a=coeffVal(rng,paper),b=constVal(rng,paper),left=paper==="calc"?rng.choice([-3.5,-2.5,-1.5,0.5,1.5]):rng.choice([-4,-3,-2,-1,0,1]);const right=left+(paper==="calc"?rng.choice([3,4,5]):rng.choice([3,4,5,6]));const ls=rng.choice(["<","<="]),rs=rng.choice(["<","<="]);return{paper,expr:`${fmt(a*left+b)}${ls}${fmt(a)}x+${fmt(b)}${rs}${fmt(a*right+b)}`,target:{kind:"compound",left,leftSym:ls,rightSym:rs,right},partials:[{target:{kind:"compound",left:a*left+b,leftSym:ls,rightSym:rs,right:a*right+b},marks:1,message:"You removed neither the constant nor the coefficient. Keep applying inverse operations to all three parts."}]};}
+function integerIneqProblem(rng,paper){const [left,right]=randInterval(rng);const ls=rng.choice(["<","<="]),rs=rng.choice(["<","<="]);const shift=paper==="calc"?rng.choice([1.5,2.5]):rng.choice([2,3,4]);const expr=`${fmt(left+shift)}${ls}x+${fmt(shift)}${rs}${fmt(right+shift)}`;const target={kind:"compound",left,leftSym:ls,rightSym:rs,right};const list=intSolutionsFromCompound(left,ls,rs,right);return{paper,expr,target,list};}
+function integerSolveQuestion(rng,paper,marks=3){const p=integerIneqProblem(rng,paper);const rep=paper==="calc"?pointLinePart(1,textLine("Click every integer value shown that is in the solution set."),rangeAroundList(p.list),p.list,listReveal("Answer",p.list)):numberlinePart(1,textLine("Represent the solution on the number line."),nlFromIneq(p.target),rawTextLine(`<b>Answer:</b> number line for ${mathHTML(plainIneq(p.target),"inline")}`),-10,10);if(marks<=3)return makeQuestion("A24","integer",paper,[
+ ineqInputPart(2,solvePrompt(p.expr)+textLine("x is an integer. Write the solution as an inequality."),p.target),
+ rep
+]);return makeQuestion("A24","integer",paper,[
+ ineqInputPart(2,solvePrompt(p.expr)+textLine("x is an integer. Write the solution as an inequality."),p.target),
+ listPart(1,textLine("Write the full integer solution set."),p.list,listReveal("Answer",p.list)),
+ rep
+]);}
+function a24Standard1(rng,paper){return solvePartFromProblem(rng.choice([oneStepAdd,oneStepSub,multPos,multNeg,divisionProblem])(rng,paper),1);}
+function a24Standard2(rng,paper){return solvePartFromProblem(rng.choice([oneStepAdd,oneStepSub,multPos,multNeg,twoStepPos,twoStepNeg,twoSided])(rng,paper),2);}
+function a24Standard3(rng,paper){return rng.float()<0.35?integerSolveQuestion(rng,paper,3):solvePartFromProblem(twoSided(rng,paper),3);}
+function apConfig(rng,paper,marks=5){const type=rng.choice(marks>=4?["tickets","freezer","box","range","coach","shelf"]:["tickets","club","freezer","box","coach","fundraiser","shelf"]);
+if(type==="tickets"){const cost=paper==="calc"?4.8:4,budget=paper==="calc"?31.2:28,max=Math.floor(budget/cost);return{context:textLine(`A ticket costs £${fmt(cost)}.`)+textLine("x is the number of tickets bought.")+textLine("x is a whole number of tickets and x ≥ 1.")+textLine(`The total cost is at most £${fmt(budget)}.`),model:`${fmt(cost)}x<=${fmt(budget)}`,target:{kind:"single",sym:"<=",num:budget/cost},list:Array.from({length:max},(_,i)=>i+1),ask:"greatest",answer:max};}
+if(type==="club"){const already=paper==="calc"?11:7,needed=paper==="calc"?18:12;const min=Math.ceil(needed-already);return{context:textLine("A community centre is running a revision workshop.")+textLine(`There are already ${fmt(already)} students signed up for the workshop.`)+textLine(`The workshop can only run if at least ${fmt(needed)} students are signed up in total.`)+textLine("x is the number of extra students who sign up.")+textLine("x is a whole number of extra students and x ≥ 0."),model:`${fmt(already)}+x>=${fmt(needed)}`,target:{kind:"single",sym:">=",num:needed-already},list:Array.from({length:6},(_,i)=>min+i),ask:"smallest",answer:min};}
+if(type==="freezer"){const start=paper==="calc"?12.5:10,rate=paper==="calc"?2.5:3,safe=paper==="calc"?0:-2;const max=Math.floor((start-safe)/rate);return{context:textLine(`The temperature after x whole hours is ${fmt(start)} − ${fmt(rate)}x.`)+textLine(`Food is safe while the temperature is at least ${fmt(safe)}°C.`)+textLine("x is the number of whole hours after the freezer is switched on.")+textLine("x is a whole number and x ≥ 0."),model:`${fmt(start)}-${fmt(rate)}x>=${fmt(safe)}`,target:{kind:"single",sym:"<=",num:(start-safe)/rate},list:Array.from({length:max+1},(_,i)=>i),ask:"greatest",answer:max,partial:{target:{kind:"single",sym:">=",num:(start-safe)/rate},marks:1,message:"The boundary is right, but the inequality reverses when solving a decreasing expression."}};}
+if(type==="box"){const cap=paper==="calc"?18:20,base=paper==="calc"?5.4:5,w=paper==="calc"?1.8:3;const max=Math.floor((cap-base)/w);return{context:textLine(`A box can hold at most ${fmt(cap)} kg.`)+textLine(`It already contains ${fmt(base)} kg.`)+textLine(`Each extra item weighs ${fmt(w)} kg.`)+textLine("x is the number of extra items.")+textLine("x is a whole number of extra items and x ≥ 0."),model:`${fmt(base)}+${fmt(w)}x<=${fmt(cap)}`,target:{kind:"single",sym:"<=",num:(cap-base)/w},list:Array.from({length:max+1},(_,i)=>i),ask:"greatest",answer:max};}
+if(type==="coach"){const seats=paper==="calc"?32:30,booked=paper==="calc"?23:22;const max=seats-booked;return{context:textLine("A coach is being booked for a school trip.")+textLine(`The coach has ${fmt(seats)} seats.`)+textLine(`There are already ${fmt(booked)} seats booked.`)+textLine("x is the number of extra seats booked.")+textLine("x is a whole number of extra seats and x ≥ 0.")+textLine("The number of booked seats cannot be more than the number of seats on the coach."),model:`${fmt(booked)}+x<=${fmt(seats)}`,target:{kind:"single",sym:"<=",num:max},list:Array.from({length:max+1},(_,i)=>i),ask:"greatest",answer:max};}
+if(type==="fundraiser"){const raised=paper==="calc"?16.5:18,donation=paper==="calc"?3.5:4,target=paper==="calc"?41:42;const min=Math.ceil((target-raised)/donation);return{context:textLine("A charity stall is raising money for a target amount.")+textLine(`The stall has already raised £${fmt(raised)}.`)+textLine(`Each extra sponsor gives £${fmt(donation)}.`)+textLine(`The stall needs to raise at least £${fmt(target)} in total.`)+textLine("x is the number of extra sponsors.")+textLine("x is a whole number of extra sponsors and x ≥ 0."),model:`${fmt(raised)}+${fmt(donation)}x>=${fmt(target)}`,target:{kind:"single",sym:">=",num:(target-raised)/donation},list:Array.from({length:6},(_,i)=>min+i),ask:"smallest",answer:min};}
+if(type==="shelf"){const cap=paper==="calc"?33.5:34,base=paper==="calc"?8.5:10,w=paper==="calc"?2.5:4;const max=Math.floor((cap-base)/w);return{context:textLine("A storage shelf has a maximum safe load.")+textLine(`The shelf can hold at most ${fmt(cap)} kg.`)+textLine(`There is already ${fmt(base)} kg on the shelf.`)+textLine(`Each extra file box weighs ${fmt(w)} kg.`)+textLine("x is the number of extra file boxes put on the shelf.")+textLine("x is a whole number of extra file boxes and x ≥ 0."),model:`${fmt(base)}+${fmt(w)}x<=${fmt(cap)}`,target:{kind:"single",sym:"<=",num:(cap-base)/w},list:Array.from({length:max+1},(_,i)=>i),ask:"greatest",answer:max};}
+const base=paper==="calc"?3:4,rate=paper==="calc"?1.5:2,lo=paper==="calc"?13.5:14,hi=paper==="calc"?21:20;const left=(lo-base)/rate,right=(hi-base)/rate;const list=intSolutionsFromCompound(left,"<=","<=",right);return{context:textLine(`A tank already contains ${fmt(base)} litres.`)+textLine(`Each bottle adds ${fmt(rate)} litres.`)+textLine(`The tank must contain at least ${fmt(lo)} litres and no more than ${fmt(hi)} litres.`)+textLine("x is the number of bottles added.")+textLine("x is a whole number of bottles and x ≥ 0."),model:`${fmt(lo)}<=${fmt(base)}+${fmt(rate)}x<=${fmt(hi)}`,target:{kind:"compound",left,leftSym:"<=",rightSym:"<=",right},list,ask:"list",answer:list};}
+function apRepresentationPart(c,paper,marks){if(paper==="calc")return pointLinePart(marks,textLine("Click every possible integer value of x."),rangeAroundList(c.list),c.list,listReveal("Answer",c.list));return numberlinePart(marks,textLine("Represent the possible values of x on the number line."),nlTargetFromIntegerList(c.list),numberlineRevealFromList(c.list),-10,10);}
+function apQuestion(rng,paper,marks){const c=apConfig(rng,paper,marks);const modelPart=textAcceptPart(1,c.context+textLine("Write an inequality in x."),[c.model],revealExpr("Inequality",c.model),[],true);const interpretPart=Array.isArray(c.answer)?listPart(1,textLine("Write all possible whole-number values of x."),c.answer,listReveal("Answer",c.answer)):numberPart(1,textLine(`What is the ${c.ask} possible value of x?`),c.answer,rawTextLine(`<b>Answer:</b> ${c.answer}`));if(marks===1)return makeQuestion("A24AP","AP1",paper,[modelPart]);if(marks===2)return makeQuestion("A24AP","AP2",paper,[modelPart,interpretPart]);if(marks===3)return makeQuestion("A24AP","AP3",paper,[modelPart,ineqInputPart(1,textLine("Solve the inequality."),c.target,c.partial?[c.partial]:[]),interpretPart]);if(marks===4){if(c.target.kind==="compound")return makeQuestion("A24AP","AP4",paper,[modelPart,ineqInputPart(2,textLine("Solve the inequality and write the solution as an inequality."),c.target,c.partial?[c.partial]:[]),apRepresentationPart(c,paper,1)]);return makeQuestion("A24AP","AP4",paper,[modelPart,ineqInputPart(1,textLine("Solve the inequality and write the solution as an inequality."),c.target,c.partial?[c.partial]:[]),apRepresentationPart(c,paper,2)]);}if(c.target.kind==="compound")return makeQuestion("A24AP","AP5",paper,[modelPart,ineqInputPart(2,textLine("Solve the inequality and write the solution as an inequality."),c.target,c.partial?[c.partial]:[]),apRepresentationPart(c,paper,2)]);return makeQuestion("A24AP","AP5",paper,[modelPart,ineqInputPart(1,textLine("Solve the inequality and write the solution as an inequality."),c.target,c.partial?[c.partial]:[]),interpretPart,apRepresentationPart(c,paper,2)]);}
+function a24Four(rng,paper){return makeQuestion("A24","4M",paper,[...solvePartFromProblem(rng.choice([oneStepAdd,multNeg,twoStepPos,twoStepNeg])(rng,paper),2).parts,...solvePartFromProblem(twoSided(rng,paper),2).parts]);}
+function a24Five(rng,paper){return makeQuestion("A24","5M",paper,[...solvePartFromProblem(rng.choice([oneStepAdd,multNeg,divisionProblem])(rng,paper),2).parts,...(rng.float()<0.5?integerSolveQuestion(rng,paper,3).parts:solvePartFromProblem(twoSided(rng,paper),3).parts)]);}
+function buildA24Question(marks,paper,rng){if(marks===1)return a24Standard1(rng,paper);if(marks===2)return a24Standard2(rng,paper);if(marks===3)return a24Standard3(rng,paper);if(marks===4){const p1=solvePartFromProblem(rng.choice([oneStepAdd,multNeg,twoStepPos])(rng,paper),2).parts;const p2=solvePartFromProblem(rng.choice([twoSided,oneStepSub,twoStepNeg])(rng,paper),2).parts;return makeQuestion("A24","4M",paper,[...p1,...p2]);}return a24Five(rng,paper);}
+function buildQuestion(topic,marks,paper,rng){if(topic==="A22")return buildA22Question(marks,paper,rng);if(topic==="A23")return buildA23Question(marks,paper,rng);if(topic==="A24AP")return apQuestion(rng,paper,marks);return buildA24Question(marks,paper,rng);}
+const topicSel=document.getElementById("topicSel"),marksSel=document.getElementById("marksSel"),calcSel=document.getElementById("calcSel"),preview=document.getElementById("preview"),fb=document.getElementById("fb"),regenBtn=document.getElementById("regenBtn"),checkBtn=document.getElementById("checkBtn"),revealBtn=document.getElementById("revealBtn");let current=null,lastSeed=cryptoSeed();
+function initTopicDropdown(){topicSel.innerHTML=TOPICS.map(t=>`<option value="${t.code}">${t.labelCode||t.code} — ${t.name}</option>`).join("");topicSel.value="A22";}
+function renderQuestion(q){const topic=TOPICS.find(t=>t.code===q.topicCode),multi=q.parts.length>1,displayCode=topic?(topic.labelCode||topic.code):q.topicCode;preview.innerHTML=`<div class="qpanel"><div class="qhead"><h3>${displayCode} — ${topic?topic.name:q.topicCode}<span class="badge">[${q.marksTotal} mark${q.marksTotal===1?"":"s"}]</span></h3>${paperTagHtml(q.paperMode,q.topicCode)}</div><div class="qbody">${q.parts.map((part,idx)=>{const full=partNeedsFullWidth(part);return `<div class="item ${multi?"multi":"single"} ${full?"fullwidth-inputs":""}">${multi?`<div class="parttop"><div class="partlabel">${letters(idx)}</div><div class="endmark">[${part.marks}]</div></div>`:""}<div class="itemmain"><div class="qtext">${part.promptHtml}${full?renderInput(part):""}</div><div class="answercol">${full?"":renderInput(part)}</div></div><div class="partfb" id="partfb_${idx}" aria-live="polite"></div></div>`;}).join("")}</div></div>`;fb.style.display="none";fb.className="feedback";fb.innerHTML="";initWidgets();setupSymbolButtons();}
+function generateNew(){UID=0;lastSeed=cryptoSeed();const rng=makeRng(`${topicSel.value}|${marksSel.value}|${calcSel.value}|${lastSeed}`);current=buildQuestion(topicSel.value,Number(marksSel.value),calcSel.value,rng);renderQuestion(current);}
+function markCurrent(){if(!current)return;clearAllMarks();let score=0;current.parts.forEach((p,idx)=>{const res=p.mark?p.mark():{marks:0,maxMarks:p.marks,message:"No marking rule."};score+=res.marks;(res.statuses||[]).forEach(s=>setStatus(s.field,s.status));const box=document.getElementById(`partfb_${idx}`);if(box){const cls=res.marks===p.marks?"good":(res.marks===0?"bad":"partial");box.className=`partfb ${cls}`;box.innerHTML=`<b>${res.marks} / ${p.marks}</b> — ${escapeHtml(res.message||"")}`;}});fb.style.display="block";fb.className="feedback "+(score===current.marksTotal?"good":score===0?"bad":"partial");fb.innerHTML=`<b>Score:</b> ${score} / ${current.marksTotal}`;}
+function revealCurrent(){if(!current)return;fb.style.display="block";fb.className="feedback";fb.innerHTML=`<div><b>Answers:</b></div><ol class="answerlist"${current.parts.length>1?' type="a"':''}>${current.parts.map(p=>`<li>${p.revealHtml||"Answer shown in the question feedback."}</li>`).join("")}</ol>`;}
+regenBtn.addEventListener("click",generateNew);checkBtn.addEventListener("click",markCurrent);revealBtn.addEventListener("click",revealCurrent);topicSel.addEventListener("change",generateNew);marksSel.addEventListener("change",generateNew);calcSel.addEventListener("change",generateNew);initTopicDropdown();generateNew();
+
+</script>
+</body>
+</html>
